@@ -48,7 +48,7 @@ Adobe CX Enterprise Coworker을 사용하여 단일 대화 내에서 Adobe Analy
 
 ## AA-CJA 단계별 플랜으로 시작
 
->[!VIDEO](https://video.tv.adobe.com/v/3508619/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508682/?captions=kor&learn=on&enablevpops)
 
 >[!IMPORTANT]
 >
