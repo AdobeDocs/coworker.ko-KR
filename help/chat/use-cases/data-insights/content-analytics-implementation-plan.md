@@ -45,7 +45,7 @@ ht-degree: 0%
 - 기존 CJA 배포와 독립 실행형 Content Analytics 구현 간 계획이 어떻게 다른지 설명합니다.
 - 진행 상황을 추적하고 가정을 수정하고 구현 작업을 CSV 및 Jira로 내보내는 방법입니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508620/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508673/?captions=kor&learn=on&enablevpops)
 
 ## 기존 CJA 배포에 Content Analytics 추가
 
