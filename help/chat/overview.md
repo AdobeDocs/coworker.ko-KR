@@ -4,9 +4,9 @@ title: Adobe CX Enterprise Coworker 채팅 개요
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1fd895142c5f222c3a5f47e30390d2cf9072fad1
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '518'
 ht-degree: 11%
 ---
 # 동료 채팅 정보 {#overview}
@@ -45,6 +45,7 @@ ht-degree: 11%
 * Real-Time CDP B2C Edition
 * Adobe Journey Optimizer B2C Edition
 * Adobe Journey Optimizer B2B Edition
+* Adobe Campaign v8
 * Customer Journey Analytics
 * Customer Journey Analytics B2B Edition
 * Content Analytics
@@ -59,4 +60,4 @@ ht-degree: 11%
 
 ## 비디오 개요
 
->[!VIDEO](https://video.tv.adobe.com/v/3495972?captions=kor&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3495967?learn=on){transcript=true}
