@@ -4,9 +4,9 @@ title: 동료 채팅 워크플로
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 0089deb08fffb7ff7318d3b8ad0d89d465999793
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '9483'
+source-wordcount: '9536'
 ht-degree: 6%
 ---
 # 동료 채팅 워크플로 {#use-cases}
@@ -176,7 +176,7 @@ ht-degree: 6%
 | [콘텐츠 개요 만들기](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 승인된 캠페인 방향을 오퍼, 색조, 주요 메시지, 채널, 로케일, 변형 및 필수 콘텐츠에 대한 요구 사항으로 전환합니다. | `content-brief` | Adobe Journey Optimizer (AJO) | &quot;이 브리핑을 미국 가입자에게 보내는 따뜻한 윈백 이메일에 대한 작성 요구 사항으로 전환하십시오. 일요일까지 20% 할인, CTR을 KPI로 사용합니다.&quot; |
 | [이미지 생성](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 히어로 이미지, 자르기, 오버레이, 변형 및 서명된 자산을 포함하여 승인된 배치에 대한 캠페인 시각화를 만들거나 변형할 수 있습니다. | `generate-image` | Adobe Journey Optimizer (AJO) | &quot;승인된 브랜드 방향을 사용하여 이 봄 판매 이메일에 대한 프리미엄 영웅 이미지를 생성합니다.&quot; |
 | [채널 콘텐츠 저장](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 승인된 캠페인 컨텐츠를 초안 자산으로 저장하거나 AJO 또는 지원되는 다른 작업 솔루션에서 소스 템플릿에 채웁니다. | `save-channel-content` | Adobe Journey Optimizer (AJO) | &quot;승인된 콘텐츠를 소스 템플릿에 입력하고 검토할 수 있도록 준비합니다.&quot; |
-| [콘텐츠 수정 및 재생성](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 문구, 색조, 번역, 제목 줄, 작업 호출 및 검토 결과를 포함하여 기존 캠페인 콘텐츠에 대해 확인된 변경 사항을 적용합니다. | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | &quot;승인된 오퍼와 CTA을 유지하면서 톤을 더 따뜻하게 합니다.&quot; |
+| [콘텐츠 수정 및 재생성](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 기존 캠페인 콘텐츠에 확정된 변경 사항을 적용하세요. 문구, 어조, 번역, 제목 줄 및 CTA 변경과 검토에서 발견한 사항의 반영이 포함됩니다. | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | &quot;승인된 오퍼와 CTA을 유지하면서 톤을 더 따뜻하게 합니다.&quot; |
 
 **관련 정보**
 
@@ -308,6 +308,8 @@ ht-degree: 6%
 **관련 정보**
 
 * [Adobe Campaign 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/get-started){target="_blank"}에서 Adobe Campaign v8에 대한 개요를 제공합니다.
+* [AI를 사용하여 작업](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"}에서는 Adobe Campaign v8의 Coworker 및 사용 가능한 기술에 대한 개요를 제공합니다.
+* [Campaign 웹에서 AI를 사용하여 작업](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}에서는 Campaign 웹에서 Coworker를 여는 방법과 제안 프롬프트를 나열합니다.
 
 ## 최적화
 

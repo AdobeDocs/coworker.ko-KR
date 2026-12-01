@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1fd895142c5f222c3a5f47e30390d2cf9072fad1
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '2131'
+source-wordcount: '2141'
 ht-degree: 3%
 ---
 # 동료 채팅 시작 {#ui-guide}
@@ -25,6 +25,7 @@ ht-degree: 3%
 | Real-Time CDP | 현재 사용 가능 | 곧 출시 예정 |
 | Adobe Journey Optimizer | 현재 사용 가능 | 곧 출시 예정 |
 | Adobe Journey Optimizer B2B Edition | 현재 사용 가능 | 곧 출시 예정 |
+| Adobe Campaign v8 | 현재 사용 가능 | 현재 사용 가능 |
 | Customer Journey Analytics | 현재 사용 가능 | 현재 사용 가능 |
 | Customer Journey Analytics B2B Edition | 현재 사용 가능 | 현재 사용 가능 |
 | Content Analytics | 현재 사용 가능 | 현재 사용 가능 |
@@ -226,7 +227,7 @@ Coworker Chat은 아티팩트 아래에서 결과의 의미를 설명하고 주�
 
 ### 서버 연결 {#server}
 
-서버 a 통합은 Coworker Chat를 Adobe Journey Optimizer, Real-Time CDP, Target 및 Workfront과 같은 외부 도구 및 서비스에 연결합니다.
+서버 a 통합은 Coworker Chat을 Adobe Journey Optimizer, Adobe Campaign v8, Real-Time CDP, Target 및 Workfront과 같은 외부 도구 및 서비스에 연결합니다.
 
 1. **[!UICONTROL 사용자 지정]** > **[!UICONTROL 사용자]** > **[!UICONTROL 통합]**(으)로 이동
 
