@@ -6,9 +6,9 @@ description: CX Enterprise의 AI 도구에 대해 알아봅니다. CX Enterprise
 solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-source-git-commit: 4c82db341547bf3009009a3fea4a88e294ce6c24
+source-git-commit: 93419d7124f807d8862daab11856b1d3e95afe85
 workflow-type: tm+mt
-source-wordcount: '408'
+source-wordcount: '411'
 ht-degree: 20%
 ---
 
@@ -19,6 +19,7 @@ ht-degree: 20%
 - 관리 {#administration}
   - [동료에 대한 액세스 제어](./administration/access-control.md)
   - [동료가 이벤트 감사](./administration/audit.md)
+  - {hide-from-toc}[동료 크레딧 관리](./administration/manage-credits.md)
 - 동료 채팅 {#chat}
   - [동료 채팅 정보](./chat/overview.md)
   - [동료 채팅 사용 시작](./chat/ui-guide.md)
