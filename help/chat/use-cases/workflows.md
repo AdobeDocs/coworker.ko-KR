@@ -308,8 +308,8 @@ ht-degree: 6%
 **관련 정보**
 
 * [Adobe Campaign 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/get-started){target="_blank"}에서 Adobe Campaign v8에 대한 개요를 제공합니다.
-* [AI를 사용하여 작업](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"}에서는 Adobe Campaign v8의 Coworker 및 사용 가능한 기술에 대한 개요를 제공합니다.
-* [Campaign 웹에서 AI를 사용하여 작업](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}에서는 Campaign 웹에서 Coworker를 여는 방법과 제안 프롬프트를 나열합니다.
+* [AI를 사용하여 작업](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/ai-features){target="_blank"}에서는 Adobe Campaign v8의 Coworker 및 사용 가능한 기술에 대한 개요를 제공합니다.
+* [Campaign 웹에서 AI를 사용하여 작업](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/start/ai-features){target="_blank"}에서는 Campaign 웹에서 Coworker를 여는 방법과 제안 프롬프트를 나열합니다.
 
 ## 최적화
 
