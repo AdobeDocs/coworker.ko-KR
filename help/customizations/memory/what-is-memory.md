@@ -5,9 +5,9 @@ role: User, Developer
 level: Beginner, Intermediate
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '586'
 ht-degree: 0%
 ---
 
@@ -40,18 +40,6 @@ Adobe CX Enterprise Coworker의 메모리를 사용하여 대화 중에 지원�
 1. 동료가 메모리를 저장, 업데이트 또는 제거할 때 대화에서 확인 카드 또는 알림을 검토합니다.
 
 Coworker는 요청한 환경 설정이 저장되기 전에 유효한지 평가합니다.
-
-## 지원되지 않는 메모리 콘텐츠 {#unsupported-memory-content}
-
-명시적 요청은 메모리가 지원하는 것을 확장하지 않습니다. 다음 콘텐츠는 이 릴리스의 메모리 범위를 벗어납니다.
-
-| 콘텐츠 | 예 |
-| --- | --- |
-| 비즈니스 규칙 또는 논리 | 이탈에 대한 비즈니스 정의로서 90일 동안 비활성 상태입니다. |
-| 용어집 또는 용어 매핑 | 온라인 주문에서 특정 분석 지표로의 매핑. |
-| 재사용 가능한 워크플로우 또는 절차 | 캠페인 보고서 준비 및 게시를 위한 준비 절차. |
-
-작업 기본값을 비즈니스 의미와 구분합니다. 기본 데이터 보기는 일반적으로 작업하는 위치를 식별합니다. 지표, 계산 또는 용어 매핑은 정의하지 않습니다.
 
 ## 대화에 저장된 환경 설정 {#saved-preferences-in-conversations}
 
