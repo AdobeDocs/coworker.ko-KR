@@ -23,4 +23,4 @@ ht-degree: 0%
 
 자연스러운 대화를 통해 CX Enterprise Coworker을 사용하여 Adobe Campaign v8에서 캠페인 개요를 장바구니에 없는 대상으로 만드는 방법에 대해 알아봅니다. 이 비디오에서는 타깃팅 규칙을 세분화하고 프로필 예 및 조건 분류로 결과를 확인한 다음, 대상자 만들기를 승인하고 Campaign에서 생성된 워크플로우를 검토합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509274/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509279/?captions=kor&learn=on)
