@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 3%
 ---
 # 동료 채팅 시작 {#ui-guide}
@@ -41,7 +41,7 @@ ht-degree: 3%
 
 Adobe 자격 증명을 사용하여 [!DNL Coworker]에 로그인합니다.
 
-1. Adobe ID을 사용하여 CX Enterprise에 [로그인](https://experienceleague.adobe.com/ko/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise).
+1. Adobe ID을 사용하여 CX Enterprise에 [로그인](https://experienceleague.adobe.com/en/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise).
 
    로그인한 후 [!DNL CX Enterprise] 응용 프로그램 메뉴에서 또는 직접 연결되는 링크를 사용하여 [!DNL Coworker]을(를) 열 수 있습니다.
 
@@ -53,7 +53,7 @@ Adobe 자격 증명을 사용하여 [!DNL Coworker]에 로그인합니다.
 
 ## 동료 채팅의 기본 사항 알아보기
 
->[!VIDEO](https://video.tv.adobe.com/v/3498572?captions=kor&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3498558?learn=on)
 
 ## Coworker 환경 설정 지정 {#preferences}
 
@@ -64,7 +64,7 @@ Adobe 자격 증명을 사용하여 [!DNL Coworker]에 로그인합니다.
 | 설정 / 옵션 | 사용 대상 |
 | --- | --- |
 | 계정 이름 및 이메일 | 로그인한 Adobe 계정을 확인합니다. |
-| **[!UICONTROL 알림]**(벨 아이콘) | [알림](https://experienceleague.adobe.com/ko/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud)을 봅니다. |
+| **[!UICONTROL 알림]**(벨 아이콘) | [알림](https://experienceleague.adobe.com/en/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud)을 봅니다. |
 | **[!UICONTROL 테마]** | 밝은 테마와 어두운 테마 간을 전환합니다. |
 | **[!UICONTROL 앱 설정]** | 계정 세부 정보 및 작업 공간 설정을 봅니다. |
 | **[!UICONTROL 환경 설정]** | [환경 설정](https://experienceleague.adobe.com/ko/docs/core-services/interface/features/account-preferences) 계정을 엽니다. 화살표는 페이지가 Coworker 외부에서 열린다는 것을 나타냅니다. |
@@ -219,7 +219,7 @@ Coworker Chat은 아티팩트 아래에서 결과의 의미를 설명하고 주�
 스킬은 동료채팅이 신청할 때 자동으로 사용하는 전문 기능입니다. 채팅에 **/**&#x200B;을(를) 입력하여 스킬을 직접 시작할 수도 있습니다. **[!UICONTROL 스킬]** 탭에는 설치된 모든 스킬이 나열됩니다.
 
 1. **[!UICONTROL 스킬]** 탭에서 **[!UICONTROL 스킬 추가]**&#x200B;를 클릭하여 새 소스에서 스킬을 설치합니다.
-1. 스킬을 찾으려면 **[!UICONTROL 검색]**&#x200B;에 이름을 입력하십시오.
+1. 스킬을 찾으려면 **[!UICONTROL 검색]**에 이름을 입력하십시오.
 보기 토글을 사용하여 격자선과 목록 레이아웃 간에 전환합니다.
 1. 동료 채팅에서 이 플러그인을 사용할 때 이 플러그인이 속한 항목과 이 플러그인에 포함된 파일을 볼 기술을 선택합니다.
 
@@ -264,10 +264,12 @@ Coworker Chat은 아티팩트 아래에서 결과의 의미를 설명하고 주�
 
 ### 메모리 관리
 
-메모리를 사용하면 Coworker Chat이 대화 전반에 걸쳐 사용자의 선호도를 기억하므로 응답이 시간 경과에 따라 적절합니다. **[!UICONTROL 메모리]** 탭을 사용하여 보관 항목을 제어합니다.
+지원되는 전문가 환경 설정 및 작업 기본값을 기억하도록 동료 채팅에 명시적으로 요청하십시오. 동료는 나중에 대화할 때 저장된 환경 설정을 자동으로 적용합니다.
 
-1. 사용자 지정 페이지에서 **[!UICONTROL 메모리]**&#x200B;를 클릭합니다.
-1. **[!UICONTROL 메모리 사용]**&#x200B;을 켭니다. 동료 채팅이 세션 간에 기억되지 않도록 하려면 이 설정을 끄십시오.
-1. **[!UICONTROL 저장된 환경 설정]**&#x200B;에서 동료 채팅이 저장된 내용을 검토하십시오. 각 항목을 편집, 삭제 또는 검사하고 범주별로 항목을 필터링할 수 있습니다.
-1. **[!UICONTROL 저장된 메모리 내역]**&#x200B;을 사용하여 메모리 변경 타임라인을 확인하세요.
+저장된 메모리를 보거나 삭제하거나 사용자 수준에서 메모리를 비활성화하려면 **[!UICONTROL 사용자 지정]** > **[!UICONTROL 메모리]**(으)로 이동하십시오.
 
+환경 설정을 편집하려면 동료 채팅에게 채팅에서 업데이트하도록 요청하세요.
+
+지원되는 예제와 범위 경계에 대해서는 [Coworker의 메모리](/help/customizations/memory/what-is-memory.md)를 참조하십시오.
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->

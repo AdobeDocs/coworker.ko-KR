@@ -4,14 +4,14 @@ description: Adobe CX Enterprise Coworker Chat을 설정하여 Customer Journey 
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ab2ef6014d3e64e264b46e5a0c43653fe36bbea
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '2220'
+source-wordcount: '2208'
 ht-degree: 4%
 ---
 # 동료 채팅을 사용하여 데이터 분석 시작
 
-Adobe CX Enterprise Coworker Chat을 설정하여 Customer Journey Analytics 데이터 보기 또는 Adobe Analytics 보고서 세트를 분석한 다음 작업 예를 따릅니다. 사용 사례, 기술 및 모범 사례를 포함하여 공동 작업자 채팅으로 수행할 수 있는 작업에 대한 개요는 [공동 작업자 채팅으로 데이터 분석](/help/chat/use-cases/data-insights/analytics-overview.md)을 참조하세요. 대신 Customer Journey Analytics Analysis Workspace의 채팅 패널에서 Coworker를 사용하려면 Customer Journey Analytics 안내서에서 [Coworker를 위한 제품 내 경험 사용](https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-workspace/coworker)을 참조하십시오.
+Adobe CX Enterprise Coworker Chat을 설정하여 Customer Journey Analytics 데이터 보기 또는 Adobe Analytics 보고서 세트를 분석한 다음 작업 예를 따릅니다. 사용 사례, 기술 및 모범 사례를 포함하여 공동 작업자 채팅으로 수행할 수 있는 작업에 대한 개요는 [공동 작업자 채팅으로 데이터 분석](/help/chat/use-cases/data-insights/analytics-overview.md)을 참조하세요. 대신 Customer Journey Analytics Analysis Workspace의 채팅 패널에서 Coworker를 사용하려면 Customer Journey Analytics 안내서에서 [Coworker를 위한 제품 내 경험 사용](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/coworker)을 참조하십시오.
 
 시작하기 전에 Coworker 채팅 인터페이스 및 사용자 지정 옵션을 학습한 다음 Coworker가 Customer Journey Analytics 또는 Adobe Analytics 및 관련 데이터 보기 또는 보고서 세트에 연결되어 있는지 확인합니다.
 
@@ -60,7 +60,7 @@ Customer Journey Analytics의 다양한 데이터 보기 또는 Adobe Analytics�
 
 ### 사용할 데이터 보기 또는 보고서 세트 결정
 
-답변할 질문 유형을 동료에게 알려 주고 해당 정보를 제공하는 액세스 권한이 있는 데이터 보기 또는 보고서 세트를 질문합니다. [데이터 보기 또는 보고서 세트를 메모리의 기본 설정으로 설정](#add-a-data-view-or-report-suite-preference-in-memory)할 수도 있습니다.
+답변할 질문 유형을 동료에게 알려 주고 해당 정보를 제공하는 액세스 권한이 있는 데이터 보기 또는 보고서 세트를 질문합니다. [보고 기본값을 메모리에 저장](#add-a-data-view-or-report-suite-preference-in-memory)할 수도 있습니다.
 
 **사용자:**
 
@@ -94,15 +94,15 @@ Customer Journey Analytics의 다양한 데이터 보기 또는 Adobe Analytics�
 
 >[!ENDSHADEBOX]
 
-### 메모리에 데이터 보기 또는 보고서 세트 환경 설정 추가
+### 보고 기본값 저장 {#add-a-data-view-or-report-suite-preference-in-memory}
 
-동료 채팅에는 모든 채팅에 적용되는 정보에 액세스할 수 있는 메모리 기능이 포함되어 있습니다. 선호하는 데이터 보기 또는 보고서 세트를 동료의 메모리에 환경 설정으로 추가하는 것이 좋습니다.
+기본 데이터 보기 또는 보고서 세트를 기억하도록 동료 채팅에 명시적으로 요청하십시오. 예를 들어 기본 데이터 보기는 `Customer lifecycle`임을 기억하도록 요청하십시오.
 
-1. 동료 채팅의 왼쪽 탐색 메뉴에서 메모리 아이콘을 선택합니다.
+데이터 세트, 차원 및 필터에 대한 환경 설정을 요청할 수도 있습니다. 동료 는 요청된 각 환경 설정이 유효한지 평가합니다.
 
-1. 메모리 페이지의 [!UICONTROL **저장된 환경 설정**] 섹션에서, 채팅에서 Coworker Chat이 사용할 데이터 보기 또는 보고서 세트를 하나 이상 지정합니다.
+동료가 기본 설정을 저장하면 채팅에서 확인 카드 또는 알림을 검토합니다. 동료는 나중에 대화할 때 저장된 기본값을 적용합니다.
 
-   ![왼쪽 레일의 메모리 섹션](../../assets/coworker-memory.png)
+저장된 기본 설정은 데이터 액세스 권한을 부여하거나 지표를 정의하지 않습니다. 지원되는 환경 설정 및 제외는 [Coworker의 메모리](/help/customizations/memory/what-is-memory.md)를 참조하십시오.
 
 ## 예: 고객이 드롭오프하는 위치 찾기
 
@@ -335,7 +335,7 @@ funnel은 체크아웃할 때까지 디바이스 간에 동일하며 모바일�
 
 1. (선택 사항) 선택한 모든 사람과 Workspace 프로젝트를 공유합니다.
 
-   Analysis Workspace에 대한 자세한 내용은 Customer Journey Analytics 설명서에서 [Analysis Workspace 개요](https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-workspace/home) 또는 Adobe Analytics 설명서에서 [Analysis Workspace 개요](https://experienceleague.adobe.com/ko/docs/analytics/analyze/analysis-workspace/home)를 참조하십시오.
+   Analysis Workspace에 대한 자세한 내용은 Customer Journey Analytics 설명서에서 [Analysis Workspace 개요](https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-workspace/home) 또는 Adobe Analytics 설명서에서 [Analysis Workspace 개요](https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/home)를 참조하십시오.
 
 ## 다음 단계
 

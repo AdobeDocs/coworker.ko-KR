@@ -11,18 +11,15 @@ role:
   - Leader
 level: Beginner
 doc-type: Tutorial
-duration: 262
 jira: UGP-22688
-source-git-commit: 2d4922c334bcc2ec93dec46098a9c021623034ad
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '711'
+source-wordcount: '668'
 ht-degree: 0%
 ---
 # [!DNL Coworker]&#x200B;(으)로 디지털 캠페인 시작 계획
 
-새 속성에 대한 디지털 출시를 계획한다는 것은 일반적으로 분석, 대상, 크리에이티브 및 웹 팀의 작업을 가져오는 것을 의미하며 몇 주가 걸릴 수 있습니다. 이 비디오에서는 Adobe Enterprise Coworker가 Miami의 새 속성에 대한 디지털 출시를 계획하는 방법을 한 번의 대화로 알아봅니다. 동료는 첫 번째 메시지에서 목표와 내역을 이해하고 자사 Experience Platform 데이터와 Semrush의 라이브 시장 인텔리전스를 결합한 다음 대상, 고객 여정, 콘텐츠 실험 및 랜딩 페이지를 구축하며 거버넌스, 동의 및 비즈니스 규칙은 필요한 위치에 대한 인적 검토와 함께 유지됩니다.
-
->[!VIDEO](https://video.tv.adobe.com/v/3503878?captions=kor&learn=on)
+새 속성에 대한 디지털 출시를 계획하는 것은 일반적으로 분석, 대상, 크리에이티브 및 웹 팀을 조정하는 것을 의미합니다. Adobe CX Enterprise Coworker에서 Miami의 새 속성에 대한 디지털 출시를 계획하는 방법을 한 번의 대화에서 알아봅니다. Experience Platform 데이터와 [!DNL SEMrush]의 시장 인텔리전스를 결합하여 대상, 여정, 콘텐츠 실험 및 랜딩 페이지를 빌드합니다. 출시 기간 동안 거버넌스, 동의, 비즈니스 규칙 및 인적 검토 사항을 적절히 유지합니다.
 
 ## 하루의 우선 순위를 정하고 목표를 명확히 제시
 
@@ -72,13 +69,13 @@ Coworker는 이메일을 만들기 전에 콘텐츠 분석을 검토하여 유�
 * 권장 사항을 생성하고 변형 A(유리)와 변형 B(감정)의 두 가지 변형을 사용하여 실험을 설정합니다.
 * Journey Optimizer에서 모든 항목을 구성한 다음 Adobe Experience Manager에서 오퍼 랜딩 페이지를 빌드합니다.
 
-## 장기 기억으로 결과 측정
+## 캠페인 결과 측정 {#measure-results-with-long-term-memory}
 
-출시 후 몇 주 동안 Coworker는 장기 메모리를 사용하여 캠페인이 어떻게 실행되고 있는지 확인합니다.
+실행 몇 주 후 캠페인 대화로 돌아가서 캠페인 성과를 검토합니다.
 
-* 이 측정은 대화 초기의 동일한 벤치마크 캠페인에 대한 결과입니다. 스레드를 손실하지 않았습니다.
-* 거버넌스 및 비즈니스 규칙이 적용되는 동안 복잡한 다중 시스템 시작을 실행할 수 있도록 해 줍니다.
-* 필요한 모든 곳에서 사람의 검토를 사용할 수 있도록 하고 Adobe Workfront에서 작업을 완료하도록 표시합니다.
+분석에 필요한 캠페인 및 벤치마크 세부 정보를 제공합니다. 저장된 메모리 환경 설정은 전체 캠페인 워크플로우를 유지하거나 자동으로 성능을 모니터링하지 않습니다.
+
+저장된 환경 설정과 대화 내용을 구분하려면 [동료의 메모리](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history)를 참조하세요.
 
 ## 동료가 B2C 마케팅에 중요한 이유
 

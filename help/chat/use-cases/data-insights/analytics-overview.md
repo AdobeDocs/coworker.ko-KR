@@ -4,9 +4,9 @@ description: Adobe CX Enterprise Coworker 채팅을 사용하여 Customer Journe
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1436'
+source-wordcount: '1407'
 ht-degree: 1%
 ---
 
@@ -24,7 +24,7 @@ Coworker Chat을 사용하면 팀이 자연어를 사용하여 Adobe 제품 작�
 
 동료 채팅에서 시각화를 만들면 더 많은 수동 제어를 위해 언제든지 Analysis Workspace에서 열 수 있습니다. [Analysis Workspace에서 시각화 열기](/help/chat/use-cases/data-insights/analytics-chat.md#open-a-visualization-in-analysis-workspace)를 참조하십시오.
 
-Customer Journey Analytics에서는 Analysis Workspace의 채팅 패널에서 Coworker를 사용할 수도 있습니다. 여기서 Coworker는 열려 있는 프로젝트를 컨텍스트로 사용하며 패널, 테이블 및 구성 요소를 프로젝트에 직접 추가할 수 있습니다. 사용할 항목을 결정하려면 Customer Journey Analytics 안내서에서 [Workspace의 Coworker와 Coworker 애플리케이션 중에서 선택](https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-workspace/coworker#choose-between-coworker-in-workspace-and-the-coworker-application)을 참조하십시오.
+Customer Journey Analytics에서는 Analysis Workspace의 채팅 패널에서 Coworker를 사용할 수도 있습니다. 여기서 Coworker는 열려 있는 프로젝트를 컨텍스트로 사용하며 패널, 테이블 및 구성 요소를 프로젝트에 직접 추가할 수 있습니다. 사용할 항목을 결정하려면 Customer Journey Analytics 안내서에서 [Workspace의 Coworker와 Coworker 애플리케이션 중에서 선택](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/coworker#choose-between-coworker-in-workspace-and-the-coworker-application)을 참조하십시오.
 
 ## 빠른 답변 및 깊이 있는 작업
 
@@ -93,7 +93,7 @@ Customer Journey Analytics 또는 Adobe Analytics 데이터를 분석하는 데 
   * 데이터의 유효성을 검사할 때 비교할 특정 보고서 세트 및 데이터 보기의 이름을 지정합니다.
   * 먼저 분석을 완료한 다음 동료 채팅에 요청하여 기술로 저장해 두십시오. 그러면 명확하고 설명적인 이름이 지정되고 재사용할 빈도가 얼마나 되는지 알 수 있습니다.
 
-* 동료 채팅 메모리에 표준 방향을 추가합니다. 예를 들어, 항상 동일한 데이터 보기 또는 보고서 세트의 데이터를 사용하는 경우 해당 데이터를 메모리에 추가합니다. 자세한 내용은 Coworker Chat을 사용하여 데이터 분석 시작에서 [메모리에 데이터 보기 또는 보고서 세트 환경 설정 추가](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)를 참조하십시오.
+* 관련 향후 대화를 위해 기본 데이터 보기 또는 보고서 세트를 기억하도록 동료 채팅에 명시적으로 요청하십시오. [보고 기본값 저장](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)을 참조하십시오.
 
 ## 다음 단계
 
