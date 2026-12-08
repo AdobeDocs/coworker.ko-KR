@@ -4,14 +4,20 @@ description: CX Enterprise Coworker 설명서에서 새 문서와 비디오의 �
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c29ae8ac2b69dd3d5e52529875a9224cb697ebee
+source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '579'
 ht-degree: 1%
 ---
 # 설명서 업데이트 {#documentation-updates}
 
 이 페이지를 사용하여 CX Enterprise Coworker 설명서에서 새롭고 실질적으로 업데이트된 콘텐츠를 찾을 수 있습니다. 업데이트는 월별로 나열되며 가장 최근 업데이트가 먼저 나열됩니다. Teams용 Coworker에 대한 제품 변경 사항은 [Teams용 Coworker 릴리스 정보](../coworker-for-teams/release-notes.md)를 참조하십시오.
+
+## 2026년 12월 {#dec-2026}
+
+**2026년 12월 8일**
+
+* 업데이트됨: [동료 채팅 워크플로](../chat/use-cases/workflows.md). 이제 Journey Optimizer 오케스트레이션된 캠페인으로 이름이 지정된 오케스트레이션된 캠페인 섹션에는 오케스트레이션된 캠페인 목록, 오케스트레이션된 캠페인 가져오기 및 오케스트레이션된 캠페인 워크플로 렌더러 기술을 대체하는 오케스트레이션된 캠페인 워크플로 기술이 나열됩니다.
 
 ## 2026년 11월 {#nov-2026}
 
