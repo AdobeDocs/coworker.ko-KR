@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 3%
 ---
 # 동료 채팅 시작 {#ui-guide}
@@ -264,10 +264,12 @@ Coworker Chat은 아티팩트 아래에서 결과의 의미를 설명하고 주�
 
 ### 메모리 관리
 
-메모리를 사용하면 Coworker Chat이 대화 전반에 걸쳐 사용자의 선호도를 기억하므로 응답이 시간 경과에 따라 적절합니다. **[!UICONTROL 메모리]** 탭을 사용하여 보관 항목을 제어합니다.
+지원되는 전문가 환경 설정 및 작업 기본값을 기억하도록 동료 채팅에 명시적으로 요청하십시오. 동료는 나중에 대화할 때 저장된 환경 설정을 자동으로 적용합니다.
 
-1. 사용자 지정 페이지에서 **[!UICONTROL 메모리]**&#x200B;를 클릭합니다.
-1. **[!UICONTROL 메모리 사용]**&#x200B;을 켭니다. 동료 채팅이 세션 간에 기억되지 않도록 하려면 이 설정을 끄십시오.
-1. **[!UICONTROL 저장된 환경 설정]**&#x200B;에서 동료 채팅이 저장된 내용을 검토하십시오. 각 항목을 편집, 삭제 또는 검사하고 범주별로 항목을 필터링할 수 있습니다.
-1. **[!UICONTROL 저장된 메모리 내역]**&#x200B;을 사용하여 메모리 변경 타임라인을 확인하세요.
+저장된 메모리를 보거나 삭제하거나 사용자 수준에서 메모리를 비활성화하려면 **[!UICONTROL 사용자 지정]** > **[!UICONTROL 메모리]**(으)로 이동하십시오.
 
+환경 설정을 편집하려면 동료 채팅에게 채팅에서 업데이트하도록 요청하세요.
+
+지원되는 예제와 범위 경계에 대해서는 [Coworker의 메모리](/help/customizations/memory/what-is-memory.md)를 참조하십시오.
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->

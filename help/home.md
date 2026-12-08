@@ -4,9 +4,9 @@ description: 조직 전반에서 고객 경험 및 마케팅 워크플로우를 
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 0400523f673d561b8c30d90ada92b0fc03765f37
 workflow-type: tm+mt
-source-wordcount: '1372'
+source-wordcount: '1374'
 ht-degree: 16%
 ---
 # CX Enterprise Coworker 개요 {#overview}
@@ -25,7 +25,7 @@ Coworker는 복잡한 교차 기능 고객 경험 워크플로우를 실행하�
 * **스킬:** 일반적인 고객 경험 작업을 위해 일반 Markdown에서 재사용 가능한 플레이북을 사용합니다.
 * **MCP 커넥터:** 기본 제공 커넥터를 사용하거나 사용자의 고유 액세스를 통해 Adobe 및 외부 시스템에서 작동합니다.
 * **거버넌스:** 승인 게이트, Adobe 조직에서 상속된 권한, 작업 실행 전 확인 및 감사 추적을 통해 제어하십시오.
-* **메모리:** 조직 규칙에서 개인 환경 설정에 이르기까지 세션 간에 환경 설정, 결정 및 수정 사항을 적용합니다.
+* **메모리:** 지원되는 전문가 환경 설정 및 작업 기본값을 명시적으로 저장한 다음 대화 간에 관련성이 있을 때 자동으로 적용합니다.
 * **Collaboration(Coworker Projects만 해당):** 모든 관련자를 하나의 프로젝트 스레드에 보관하여 검토, 승인 및 에이전트 출력을 간략한 작업부터 시작하여 작업에 연결합니다.
 
 ## 경험 선택

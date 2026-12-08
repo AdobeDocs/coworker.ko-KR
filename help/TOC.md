@@ -3,13 +3,12 @@ audience: user
 user-guide-title: CX Enterprise Coworker
 user-guide-description: 조직 전반에서 고객 경험 및 마케팅 워크플로우를 자동화하는 AI 기반의 팀원인 Adobe CX Enterprise Coworker에 대해 알아봅니다.
 description: CX Enterprise의 AI 도구에 대해 알아봅니다. CX Enterprise에서 AI를 사용하여 제품 지식을 향상시키고 운영 통찰력을 얻으십시오.
-solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-dummy: true
-source-git-commit: 012a9027de4dc557fcf66bd8454aef1859007150
+autotag-review: '2026-12-07T23:10:33.149Z'
+source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '418'
 ht-degree: 20%
 ---
 
@@ -62,6 +61,7 @@ ht-degree: 20%
       - [플랫폼 상태 평가 및 대상 구축](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [아이디어부터 활성화 준비 대상까지](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
       - [왜 내 대상이 급증하거나 감소합니까?](./chat/use-cases/audiences/why-your-audience-size-changed.md)
+      - [Adobe Campaign v8 대상 구축 및 유효성 검사](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - 여정 {#journeys}
       - [자연어를 사용하여 여정 만들기](./chat/use-cases/journeys/create-journey-from-natural-language.md)
       - [이미지에서 여정 만들기](./chat/use-cases/journeys/create-journey-from-image.md)

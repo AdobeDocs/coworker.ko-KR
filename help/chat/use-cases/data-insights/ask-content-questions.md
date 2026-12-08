@@ -4,9 +4,9 @@ description: 일반 언어부터 특정 언어까지 일반 언어로 콘텐츠�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 2%
 ---
 
@@ -121,7 +121,7 @@ Content Analytics은 자산과 경험이라는 두 가지 유형의 콘텐츠를
 * 분석할 지표 및 날짜 범위(예: 지난 분기 매출액)에 이름을 지정합니다.
 * 비교할 세그먼트, 대상 또는 채널을 지정합니다.
 * 콘텐츠의 성과가 좋은 이유를 알고 싶을 때 개별 파일이 아닌 이미지, 테마 또는 메시지와 같은 콘텐츠 속성에 대해 질문합니다.
-* 항상 동일한 데이터 보기를 분석할 경우 선호하는 데이터 보기를 동료 채팅 메모리에 추가합니다. [메모리에 데이터 보기 또는 보고서 세트 환경 설정 추가](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)를 참조하십시오.
+* 동료 채팅에 기본 데이터 보기를 기억하도록 명시적으로 요청하십시오. [보고 기본값 저장](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)을 참조하십시오.
 
 ## 다음 단계
 
