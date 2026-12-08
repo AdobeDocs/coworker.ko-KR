@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
+source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
 workflow-type: tm+mt
-source-wordcount: '1321'
+source-wordcount: '1462'
 ht-degree: 0%
 ---
 <!--
@@ -73,7 +73,7 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
    ![계약 사용량, 선택한 기간의 사용량 및 사용량 차트를 표시하는 크레딧 페이지입니다.](./assets/credits-overview.png)
 
-1. **[!UICONTROL 개요]** 탭을 선택합니다.
+1. **[!UICONTROL 개요]**&#x200B;를 클릭합니다.
 1. 첫 번째 드롭다운 메뉴에서 기간 유형을 선택합니다(예: **[!UICONTROL Month]**).
 1. 화살표 또는 두 번째 드롭다운 메뉴를 사용하여 기간을 선택합니다.
 
@@ -101,12 +101,20 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
    <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. **[!UICONTROL 신용 사용]** 탭을 선택합니다.
+1. **[!UICONTROL 크레딧 사용]**&#x200B;을 클릭하세요.
 1. 사용자 표를 검토합니다.
 
-   이 표에서는 각 사용자가 이번 달에 사용한 크레딧 수, 한도 및 사용된 한도의 백분율을 보여 줍니다. 테이블을 검색, 정렬 및 필터링하고 CSV 파일로 내보낼 수 있습니다. 이 표에는 데이터가 마지막으로 업데이트된 시기가 표시됩니다.
+   이 페이지에는 사용이 재설정되는 날짜와 제한이 마지막으로 업데이트된 날짜와 시간이 표시됩니다. 이 테이블에는 다음 열이 있습니다.
 
-   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
+   * **[!UICONTROL 사용자]**&#x200B;이(가) 각 사용자의 이름과 전자 메일 주소를 표시합니다. 열 머리글을 클릭하여 테이블을 정렬합니다.
+   * **[!UICONTROL 이번 달 크레딧]**&#x200B;은 사용자가 이번 달에 사용한 크레딧을 보여 줍니다.
+   * **[!UICONTROL 월별 제한]**&#x200B;은 사용자의 제한을 보여주거나 사용자가 면제될 경우 **[!UICONTROL 제한 없음]**&#x200B;을 보여줍니다.
+   * **[!UICONTROL % 제한]**&#x200B;은(는) 진행률 표시줄에 사용자가 사용한 제한의 백분율을 보여줍니다.
+   * **[!UICONTROL 상태]**&#x200B;은(는) 사용자가 **[!UICONTROL 활성]**, **[!UICONTROL 비활성]**&#x200B;인지 또는 한도(**[!UICONTROL 한도 도달]**)에 도달했는지 여부를 표시합니다.
+
+   표 위의 카운터는 나열된 사용자 수를 보여줍니다(예: 126명 중 50명). 사용자를 찾으려면 **[!UICONTROL 검색]**&#x200B;에 이름 또는 전자 메일 주소를 입력하세요.
+
+   <!-- FLAG: Confirm whether the table can be filtered or exported as a CSV file (PRD V1), and whether the 50 of 126 counter means paging or a loaded subset. Groups aren't in the December release. -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
@@ -120,20 +128,25 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
 ## 월별 크레딧 제한 설정 {#set-credit-limits}
 
-월별 크레딧 한도를 설정하여 각 사용자가 소비할 수 있는 크레딧의 수를 제어합니다. 한 사용자, 선택한 사용자 또는 나열된 모든 사람에 대한 제한을 설정할 수 있습니다. 계약 기간에 관계없이 각 역월(UTC)의 시작 시 제한이 재설정됩니다.
+월별 크레딧 한도를 설정하여 각 사용자가 소비할 수 있는 크레딧의 수를 제어합니다. 한 사용자, 선택한 사용자 또는 모든 사용자에 대한 제한을 설정할 수 있습니다. 계약 기간에 관계없이 각 역월(UTC)의 시작 시 제한이 재설정됩니다. **[!UICONTROL 크레딧 사용량]** 탭에는 다음 재설정 날짜가 표시됩니다.
 
-1. 신용 관리를 엽니다. 자세한 내용은 [신용 관리 열기](#open-credit-management)를 참조하십시오.
-1. 사용자 목록을 엽니다.
+1. [신용 관리 열기](#open-credit-management).
+1. **[!UICONTROL 크레딧 사용]**&#x200B;을 클릭하세요.
 
-   이 목록에는 Coworker에 액세스할 수 있는 사용자 및 기술(서비스) 계정이 포함되어 있습니다. 동료로부터 차단된 사용자는 자격이 없으며 크레딧을 받지 못합니다.
+   ![월별 한도와 모든 사용자에 대한 한도 설정 단추가 있는 사용자 테이블을 표시하는 신용 사용 탭입니다.](./assets/credit-usage.png)
 
-   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+   이 표에는 Coworker에 액세스할 수 있는 사용자와 기술(서비스) 계정이 나와 있습니다. 동료로부터 차단된 사용자는 자격이 없으며 크레딧을 받지 못합니다.
 
-1. 사용자를 한 명 이상 선택합니다.
+   <!-- FLAG: PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-   조직에 사용자가 많은 경우 검색 또는 필터를 사용하여 검색합니다.
+1. 제한을 설정할 사용자를 선택하십시오.
 
-1. **[!UICONTROL 제한 설정]**&#x200B;을 선택합니다.
+   * 한 명의 사용자를 선택하려면 해당 사용자의 행에서 편집 아이콘을 클릭합니다.
+   * 여러 사용자를 선택하려면 각 사용자 옆의 확인란을 선택한 다음 **[!UICONTROL 제한 설정]**&#x200B;을 클릭합니다. 사용자를 찾으려면 **[!UICONTROL 검색]**&#x200B;에 이름 또는 전자 메일 주소를 입력하세요.
+   * 모든 사용자를 선택하려면 **[!UICONTROL 모든 사용자에 대한 제한 설정]**&#x200B;을 클릭하세요.
+
+   <!-- FLAG: The screenshot shows the row edit icon, the row checkboxes, and Set limit for all users, but not the dialog that opens or a Set limit button after you select rows. Confirm the labels and flow for each entry point. -->
+
 1. 다음 옵션 중 하나를 선택합니다.
 
    * **[!UICONTROL 제안된 제한]:** 동료는 각 사용자에 대한 월별 제한을 계산합니다. 자세한 내용은 [제안된 한도를 계산하는 방법](#suggested-limit)을 참조하십시오.
