@@ -6,15 +6,16 @@ description: CX Enterprise의 AI 도구에 대해 알아봅니다. CX Enterprise
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
+source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '420'
 ht-degree: 20%
 ---
 
 # CX Enterprise Coworker {#content}
 
 - [동료 안내서](home.md)
+- [글로벌 준비 상태](/help/global-readiness.md)
 - [AI 플랫폼용 Adobe CX Enterprise Coworker](/help/ai-platforms.md)
 - 관리 {#administration}
   - [동료에 대한 액세스 제어](./administration/access-control.md)
