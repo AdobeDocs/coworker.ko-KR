@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 08b78e73c4ae2442996a0c20f9b9ea628ece287f
+source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
 workflow-type: tm+mt
-source-wordcount: '1131'
+source-wordcount: '1462'
 ht-degree: 0%
 ---
 <!--
@@ -61,36 +61,66 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 1. 프로필 메뉴를 열고 **[!UICONTROL 관리자 설정]**&#x200B;을 선택합니다.
 1. **[!UICONTROL 학점]**&#x200B;을 선택하세요.
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   **[!UICONTROL 개요]** 및 **[!UICONTROL 크레딧 사용량]** 탭으로 **[!UICONTROL 크레딧]** 페이지가 열립니다.
 
-<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## 크레딧 사용 보기 {#view-credit-usage}
 
 사용량 보기를 사용하여 조직 및 각 사용자의 사용량을 모니터링합니다. 사용 데이터는 4시간 이내에 새로 고쳐지므로 최근 활동이 아직 표시되지 않을 수 있습니다.
 
-1. 신용 관리를 엽니다. 자세한 내용은 [신용 관리 열기](#open-credit-management)를 참조하십시오.
-1. 다음을 보여주는 조직 요약을 검토합니다.
+1. [신용 관리 열기](#open-credit-management).
 
-   * **[!UICONTROL 라이선스]:** 계약에 포함된 크레딧입니다.
-   * **[!UICONTROL 사용]:** 조직에서 사용한 동료 크레딧입니다.
-   * **[!UICONTROL 사용 가능]:** 남아 있는 크레딧(라이선스에서 소비한 크레딧 제외)입니다.
-   * **[!UICONTROL 사용량 %]:** 사용 허가된 크레딧 점유율입니다.
-   * **계약 기간:** 계약의 시작 및 종료 날짜입니다.
+   ![계약 사용량, 선택한 기간의 사용량 및 사용량 차트를 표시하는 크레딧 페이지입니다.](./assets/credits-overview.png)
+
+1. **[!UICONTROL 개요]**&#x200B;를 클릭합니다.
+1. 첫 번째 드롭다운 메뉴에서 기간 유형을 선택합니다(예: **[!UICONTROL Month]**).
+1. 화살표 또는 두 번째 드롭다운 메뉴를 사용하여 기간을 선택합니다.
+
+   모든 날짜는 UTC로 표시됩니다. 페이지에 데이터가 실행되는 날짜가 표시됩니다.
+
+1. 전체 계약 기간에 대한 사용량을 표시하는 **[!UICONTROL 계약 사용량]**&#x200B;을 검토하십시오.
+
+   * 진행률 표시줄에는 총 계약 크레딧 중 사용된 크레딧이 표시됩니다(예: 사용된 40,000개의 크레딧 중 3,297개(8%)). 나머지 크레딧도 표시됩니다.
+   * 상태 표시기는 한도 내에 있는지 여부를 표시합니다(예: **[!UICONTROL 한도 내]**).
+   * 데이터 원본(**[!UICONTROL 라이선스 사용량]**) 및 마지막 업데이트 날짜와 시간이 진행률 표시줄 아래에 나타납니다.
+
+1. 선택한 기간에 대한 요약 카드를 검토합니다.
+
+   * **[!UICONTROL 계약 크레딧]**&#x200B;에는 계약에 포함된 크레딧이 계약 기간의 시작 및 종료 날짜와 함께 표시됩니다.
+   * **[!UICONTROL 사용됨]**&#x200B;은(는) 선택한 기간에 사용된 크레딧을 이전 기간과 비교하여 표시합니다.
+   * **[!UICONTROL 남은]**&#x200B;은(는) 선택한 기간의 일일 평균 사용량과 함께 계약에 남아 있는 크레딧을 표시합니다.
 
    라이선스 시작일 기념일에 소비된 크레딧이 재설정되었습니다. 미사용 학점은 이월되지 않습니다.
 
-   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+1. 사용 차트를 검토합니다.
 
-1. 시간 경과에 따른 크레딧 사용을 검토하십시오. 월별 보기와 누적 보기 간에 전환하고 3, 6, 12개월의 기간 또는 사용자 지정 범위를 선택합니다. 누적 보기는 라이선스가 부여된 크레딧 라인을 보여주므로 계약에 대한 진행 상황을 확인할 수 있습니다.
+   * **[!UICONTROL 누적 사용]**&#x200B;은(는) 선택한 기간에 사용된 크레딧의 총 실행 횟수를 보여줍니다.
+   * **[!UICONTROL 일별 사용]**&#x200B;은(는) 선택한 기간에 매일 사용되는 크레딧을 표시합니다. 파선은 일별 평균을 보여 줍니다.
+   * **[!UICONTROL 월별 합계]**&#x200B;는 계약 기간의 각 달에 사용된 크레딧을 보여 줍니다. 조회할 월을 선택합니다. 계약 기간이 두 달 남짓 시작되는 경우 첫 번째 달에는 해당 월의 일부만 해당됩니다.
 
-   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. 사용자 표를 검토하여 각 사용자가 이번 달에 사용한 크레딧 수, 한도 및 사용 한도의 비율을 확인하십시오. 테이블을 검색, 정렬 및 필터링하고 CSV 파일로 내보낼 수 있습니다. 이 표에는 데이터가 마지막으로 업데이트된 시기가 표시됩니다.
+1. **[!UICONTROL 크레딧 사용]**&#x200B;을 클릭하세요.
+1. 사용자 표를 검토합니다.
 
-   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+   이 페이지에는 사용이 재설정되는 날짜와 제한이 마지막으로 업데이트된 날짜와 시간이 표시됩니다. 이 테이블에는 다음 열이 있습니다.
+
+   * **[!UICONTROL 사용자]**&#x200B;이(가) 각 사용자의 이름과 전자 메일 주소를 표시합니다. 열 머리글을 클릭하여 테이블을 정렬합니다.
+   * **[!UICONTROL 이번 달 크레딧]**&#x200B;은 사용자가 이번 달에 사용한 크레딧을 보여 줍니다.
+   * **[!UICONTROL 월별 제한]**&#x200B;은 사용자의 제한을 보여주거나 사용자가 면제될 경우 **[!UICONTROL 제한 없음]**&#x200B;을 보여줍니다.
+   * **[!UICONTROL % 제한]**&#x200B;은(는) 진행률 표시줄에 사용자가 사용한 제한의 백분율을 보여줍니다.
+   * **[!UICONTROL 상태]**&#x200B;은(는) 사용자가 **[!UICONTROL 활성]**, **[!UICONTROL 비활성]**&#x200B;인지 또는 한도(**[!UICONTROL 한도 도달]**)에 도달했는지 여부를 표시합니다.
+
+   표 위의 카운터는 나열된 사용자 수를 보여줍니다(예: 126명 중 50명). 사용자를 찾으려면 **[!UICONTROL 검색]**&#x200B;에 이름 또는 전자 메일 주소를 입력하세요.
+
+   <!-- FLAG: Confirm whether the table can be filtered or exported as a CSV file (PRD V1), and whether the 50 of 126 counter means paging or a loaded subset. Groups aren't in the December release. -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+제한 설정으로 이동하려면 **[!UICONTROL 개요]** 탭에서 **[!UICONTROL 제한 관리]**&#x200B;를 선택합니다.
+
+<!-- FLAG: Confirm where Manage limits leads. -->
 
 >[!NOTE]
 >
@@ -98,17 +128,26 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
 ## 월별 크레딧 제한 설정 {#set-credit-limits}
 
-월별 크레딧 한도를 설정하여 각 사용자가 소비할 수 있는 크레딧의 수를 제어합니다. 한 사용자, 선택한 사용자 또는 나열된 모든 사람에 대한 제한을 설정할 수 있습니다. 계약 기간에 관계없이 각 역월(UTC)의 시작 시 제한이 재설정됩니다.
+월별 크레딧 한도를 설정하여 각 사용자가 소비할 수 있는 크레딧의 수를 제어합니다. 한 사용자, 선택한 사용자 또는 모든 사용자에 대한 제한을 설정할 수 있습니다. 계약 기간에 관계없이 각 역월(UTC)의 시작 시 제한이 재설정됩니다. **[!UICONTROL 크레딧 사용량]** 탭에는 다음 재설정 날짜가 표시됩니다.
 
-1. 신용 관리를 엽니다. 자세한 내용은 [신용 관리 열기](#open-credit-management)를 참조하십시오.
-1. 사용자 목록을 엽니다.
+1. [신용 관리 열기](#open-credit-management).
+1. **[!UICONTROL 크레딧 사용]**&#x200B;을 클릭하세요.
 
-   이 목록에는 Coworker에 액세스할 수 있는 사용자 및 기술(서비스) 계정이 포함되어 있습니다. 동료로부터 차단된 사용자는 자격이 없으며 크레딧을 받지 못합니다.
+   ![월별 한도와 모든 사용자에 대한 한도 설정 단추가 있는 사용자 테이블을 표시하는 신용 사용 탭입니다.](./assets/credit-usage.png)
 
-   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+   이 표에는 Coworker에 액세스할 수 있는 사용자와 기술(서비스) 계정이 나와 있습니다. 동료로부터 차단된 사용자는 자격이 없으며 크레딧을 받지 못합니다.
 
-1. 사용자를 한 명 이상 선택합니다. 조직에 사용자가 많은 경우 검색 또는 필터를 사용하여 검색합니다.
-1. **[!UICONTROL 제한 설정]**&#x200B;을 선택한 후 다음 옵션 중 하나를 선택하십시오.
+   <!-- FLAG: PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+
+1. 제한을 설정할 사용자를 선택하십시오.
+
+   * 한 명의 사용자를 선택하려면 해당 사용자의 행에서 편집 아이콘을 클릭합니다.
+   * 여러 사용자를 선택하려면 각 사용자 옆의 확인란을 선택한 다음 **[!UICONTROL 제한 설정]**&#x200B;을 클릭합니다. 사용자를 찾으려면 **[!UICONTROL 검색]**&#x200B;에 이름 또는 전자 메일 주소를 입력하세요.
+   * 모든 사용자를 선택하려면 **[!UICONTROL 모든 사용자에 대한 제한 설정]**&#x200B;을 클릭하세요.
+
+   <!-- FLAG: The screenshot shows the row edit icon, the row checkboxes, and Set limit for all users, but not the dialog that opens or a Set limit button after you select rows. Confirm the labels and flow for each entry point. -->
+
+1. 다음 옵션 중 하나를 선택합니다.
 
    * **[!UICONTROL 제안된 제한]:** 동료는 각 사용자에 대한 월별 제한을 계산합니다. 자세한 내용은 [제안된 한도를 계산하는 방법](#suggested-limit)을 참조하십시오.
    * **[!UICONTROL 사용자 지정 제한]:** 선택한 사용자가 매달 사용할 수 있는 크레딧 수를 입력합니다. 예를 들어 선택한 50명의 사용자를 매월 100학점으로 제한하려면 100을 입력합니다. 사용자가 Coworker를 열 수 있도록 허용하지만 프롬프트를 제출하지 못하도록 차단하려면 0을 입력합니다.
@@ -119,7 +158,7 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 1. 선택 사항의 요약을 검토합니다.
 1. **[!UICONTROL 적용]**&#x200B;을 선택합니다.
 
-   사용자 목록에는 선택한 각 사용자에 대한 월별 제한이 표시됩니다. 새 사용자는 처음 사용할 때 기본 제한을 받습니다(설정한 경우).
+   이제 사용자 목록에 선택한 각 사용자에 대한 월별 제한이 표시됩니다. 새 사용자는 처음 사용할 때 기본 제한을 받습니다(설정한 경우).
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
 
