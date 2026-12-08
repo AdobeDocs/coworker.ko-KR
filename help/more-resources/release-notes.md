@@ -25,7 +25,7 @@ Adobe CX Enterprise Coworker의 새로운 기능 및 업데이트에 대해 알�
 
 릴리스 범위를 더 보려면 사용하는 경험과 일치하는 메모를 선택하십시오.
 
-* [CX Enterprise Coworker 릴리스 노트](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest#cx-enterprise-coworker): Experience Platform 릴리스 노트에 나열된 Coworker Chat에 대한 기능 개선 사항 및 수정 사항입니다.
+* [CX Enterprise Coworker 릴리스 노트](https://experienceleague.adobe.com/ko/docs/experience-platform/release-notes/latest#cx-enterprise-coworker): Experience Platform 릴리스 노트에 나열된 Coworker Chat에 대한 기능 개선 사항 및 수정 사항입니다.
 * [[!UICONTROL Coworker for teams] 릴리스 정보](../coworker-for-teams/release-notes.md): Coworker for teams의 기능 개선 사항 및 수정 사항. 릴리스는 계속 제공됩니다.
 
 ## CX Enterprise 중앙 릴리스 정보 {#cx-enterprise-release-notes}
