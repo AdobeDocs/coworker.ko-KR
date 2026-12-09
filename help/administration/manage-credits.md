@@ -11,7 +11,7 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
+source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -58,8 +58,8 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 ## 미결 신용 관리 {#open-credit-management}
 
 1. 동료 경험을 엽니다. 자세한 내용은 [Coworker에 로그인](/help/chat/ui-guide.md#sign-in)을 참조하십시오.
-1. 프로필 메뉴를 열고 **[!UICONTROL 관리자 설정]**&#x200B;을 선택합니다.
-1. **[!UICONTROL 학점]**&#x200B;을 선택하세요.
+1. 프로필 메뉴를 열고 **[!UICONTROL 관리자 설정]**&#x200B;을 클릭합니다.
+1. **[!UICONTROL 점수]**&#x200B;를 클릭하세요.
 
    **[!UICONTROL 개요]** 및 **[!UICONTROL 크레딧 사용량]** 탭으로 **[!UICONTROL 크레딧]** 페이지가 열립니다.
 
@@ -118,7 +118,7 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-제한 설정으로 이동하려면 **[!UICONTROL 개요]** 탭에서 **[!UICONTROL 제한 관리]**&#x200B;를 선택합니다.
+제한 설정으로 이동하려면 **[!UICONTROL 개요]** 탭에서 **[!UICONTROL 제한 관리]**&#x200B;를 클릭합니다.
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -156,7 +156,7 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. 선택 사항의 요약을 검토합니다.
-1. **[!UICONTROL 적용]**&#x200B;을 선택합니다.
+1. **[!UICONTROL 적용]**&#x200B;을 클릭합니다.
 
    이제 사용자 목록에 선택한 각 사용자에 대한 월별 제한이 표시됩니다. 새 사용자는 처음 사용할 때 기본 제한을 받습니다(설정한 경우).
 
