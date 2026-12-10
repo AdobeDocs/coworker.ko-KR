@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: da31900f-0b2e-4267-a5f8-69290b954752
     internal-label: Customer experience management
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '142'
+source-wordcount: '139'
 ht-degree: 5%
 ---
 
@@ -37,6 +37,6 @@ PowerPoint 슬라이드와 같은 순서도 이미지를 CX Enterprise Coworker�
 
 ## 참조 -
 
-- [여정에 대한 동료: 여정 만들기](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-create){target="_blank"}, 주요 사용 사례, 모범 사례, Adobe Journey Optimizer에서 여정을 만들기 위한 범위 외 기술 확인
-- [Journey Optimizer의 동료 기술](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}, Journey Optimizer의 동료 기술에 대한 개요입니다.
+- [여정에 대한 동료: 여정 만들기](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"}, 주요 사용 사례, 모범 사례, Adobe Journey Optimizer에서 여정을 만들기 위한 범위 외 기술 확인
+- [Journey Optimizer의 동료 기술](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, Journey Optimizer의 동료 기술에 대한 개요입니다.
 - [더 많은 동료 채팅 워크플로](../workflows.md#journeys)
