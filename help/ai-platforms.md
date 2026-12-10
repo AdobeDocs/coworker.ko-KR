@@ -4,24 +4,15 @@ description: AI 플랫폼용 Adobe CX Enterprise Coworker에 대해 알아봅니
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
+source-git-commit: 30c33aa813480695bb70644348526027fa2ec185
 workflow-type: tm+mt
-source-wordcount: '2212'
+source-wordcount: '2157'
 ht-degree: 1%
 ---
 
 # AI 플랫폼용 Adobe CX Enterprise Coworker
 
 AI 플랫폼용 Adobe CX Enterprise Coworker을 사용하여 이미 사용 중인 AI 도구에서 마케팅 인사이트를 얻을 수 있습니다. 도구를 전환하지 않고 자연어로 질문할 수 있습니다. 각 플랫폼에서 Adobe CX Enterprise Coworker으로 나열된 제품을 찾습니다.
-
->[!IMPORTANT]
->
->[!DNL Real-Time CDP] MCP Beta은 2027년 1월 31일에 종료됩니다. 이 날짜 이후에는 더 이상 MCP 클라이언트를 Beta 서버에 연결할 수 없습니다.
->
->[!DNL Real-Time CDP]을(를) 계속 작업하려면 [!DNL Adobe CX Enterprise Coworker for AI Platforms]을(를) 사용하십시오.
->[!DNL Claude], [!DNL ChatGPT] 또는 [!DNL Microsoft Copilot]에 대한 [필수 구성 요소](#prerequisites) 및 [설치 지침](#set-up-coworker)을 검토하십시오.
->
->이 알림은 [!DNL Adobe CX Enterprise Coworker]이(가) 아닌 [!DNL Real-Time CDP] MCP Beta에만 적용됩니다.
 
 [Coworker 설정](#set-up-coworker)에서 사용 가능한 플랫폼과 설정 지침을 찾으십시오.
 
@@ -34,7 +25,7 @@ AI 플랫폼에서 Coworker를 사용하는 데 드는 추가 비용이 없습�
 AI 플랫폼에서 Coworker를 사용하기 전에 다음 사항을 확인하십시오.
 
 * Adobe CX Enterprise Coworker은 조직에 대해 프로비저닝되었으며, Adobe에서 해당 조직에 대한 자체 액세스 권한이 있습니다.
-* [Adobe CX Enterprise](https://business.adobe.com/kr/solutions/customer-experience-orchestration.html) 응용 프로그램 중 하나입니다.
+* [Adobe CX Enterprise](https://business.adobe.com/solutions/customer-experience-orchestration.html) 응용 프로그램 중 하나입니다.
 * [Coworker 설정](#set-up-coworker)에 나열된 AI 플랫폼에 액세스합니다.
 
 ## 데이터 액세스 및 권한 {#data-access-and-permissions}
