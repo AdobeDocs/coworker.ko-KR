@@ -4,14 +4,22 @@ description: Adobe CX Enterprise Coworker의 릴리스 및 기능 업데이트�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 9795a61218158b212f4bee2cc8f6fdd44f12bcc7
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '281'
 ht-degree: 7%
 ---
 # 릴리스 정보 {#release-notes}
 
 Adobe CX Enterprise Coworker의 새로운 기능 및 업데이트에 대해 알아봅니다. 각 릴리스를 날짜별로 검토합니다.
+
+## 2026년 12월 10일 {#december-10-2026}
+
+동료의 크레딧을 관리하고 조직 전체의 사용을 제어합니다.
+
+| 기능 | 설명 |
+| --- | --- |
+| 크레딧 관리 | 관리자는 약정된 크레딧, 사용 가능한 크레딧 및 소비된 크레딧을 보고, 조직 및 개별 사용자의 사용을 모니터링하고, 월별 크레딧 제한을 설정할 수 있습니다. [학점 관리](/help/administration/manage-credits.md)에 대해 자세히 알아보세요. |
 
 ## 2026년 12월 7일 {#december-7-2026}
 

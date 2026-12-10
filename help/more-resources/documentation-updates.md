@@ -4,16 +4,20 @@ description: CX Enterprise Coworker 설명서에서 새 문서와 비디오의 �
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 1%
+source-wordcount: '608'
+ht-degree: 0%
 ---
 # 설명서 업데이트 {#documentation-updates}
 
 이 페이지를 사용하여 CX Enterprise Coworker 설명서에서 새롭고 실질적으로 업데이트된 콘텐츠를 찾을 수 있습니다. 업데이트는 월별로 나열되며 가장 최근 업데이트가 먼저 나열됩니다. Teams용 Coworker에 대한 제품 변경 사항은 [Teams용 Coworker 릴리스 정보](../coworker-for-teams/release-notes.md)를 참조하십시오.
 
 ## 2026년 12월 {#dec-2026}
+
+**2026년 12월 10일**
+
+* 새로운 기능: [동료의 크레딧 관리](../administration/manage-credits.md). 관리자는 조직 및 사용자 크레딧 사용을 보고, 월별 크레딧 제한을 설정하고, 한도에 도달하면 경고 및 적용을 이해할 수 있습니다.
 
 **2026년 12월 8일**
 
