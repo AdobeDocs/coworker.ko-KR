@@ -4,10 +4,10 @@ description: Adobe CX Enterprise Coworker의 릴리스 및 기능 업데이트�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: ce66c70a1f2db9c46da90d9fb27b0e196660d229
 workflow-type: tm+mt
-source-wordcount: '281'
-ht-degree: 7%
+source-wordcount: '237'
+ht-degree: 8%
 ---
 # 릴리스 정보 {#release-notes}
 
@@ -29,12 +29,9 @@ Adobe CX Enterprise Coworker의 새로운 기능 및 업데이트에 대해 알�
 | --- | --- |
 | 글로벌 준비 상태 | 현지화된 제품 경험을 사용하고, 지원되는 언어로 Coworker Chat과 대화하고, 텍스트 및 서식 있는 텍스트를 번역합니다. 인터페이스 및 대화 언어에는 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어(브라질), 중국어 간체, 중국어 번체, 일본어 및 한국어가 포함됩니다. 콘텐츠 현지화 스킬은 [지원되는 번역 언어](/help/global-readiness.md#supported-translation-languages)에 나열된 21개 언어를 지원합니다. 동료는 번역하기 전에 지원되는 번역 쌍을 확인합니다. 액세스 세부 정보는 [언어 가용성](/help/global-readiness.md#language-availability)을 검토하십시오. [글로벌 준비](/help/global-readiness.md)에 대해 자세히 알아보세요. |
 
-## 동료 릴리스 노트 {#coworker-release-notes}
+## Teams용 동료 릴리스 정보 {#coworker-release-notes}
 
-릴리스 범위를 더 보려면 사용하는 경험과 일치하는 메모를 선택하십시오.
-
-* [CX Enterprise Coworker 릴리스 노트](https://experienceleague.adobe.com/ko/docs/experience-platform/release-notes/latest#cx-enterprise-coworker): Experience Platform 릴리스 노트에 나열된 Coworker Chat에 대한 기능 개선 사항 및 수정 사항입니다.
-* [[!UICONTROL Coworker for teams] 릴리스 정보](../coworker-for-teams/release-notes.md): Coworker for teams의 기능 개선 사항 및 수정 사항. 릴리스는 계속 제공됩니다.
+* 기능 개선 사항 및 수정 사항은 [[!UICONTROL 팀용 Coworker] 릴리스 노트](../coworker-for-teams/release-notes.md)를 참조하십시오. 릴리스는 계속 제공됩니다.
 
 ## CX Enterprise 중앙 릴리스 정보 {#cx-enterprise-release-notes}
 
