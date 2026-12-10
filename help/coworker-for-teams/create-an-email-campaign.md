@@ -4,9 +4,9 @@ title: 이메일 캠페인 만들기
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
+source-git-commit: 2ceb60f43620f379feed75325d9b61ef2aa3aa31
 workflow-type: tm+mt
-source-wordcount: '1169'
+source-wordcount: '1168'
 ht-degree: 0%
 ---
 # 이메일 캠페인 만들기 {#create-an-email-campaign}
@@ -124,25 +124,35 @@ AI 버튼을 사용하여 전자 메일의 제목이나 사전 헤더를 세분�
 
 모바일 또는 데스크탑 아이콘을 선택하여 이메일이 각 형식으로 어떻게 렌더링되는지 확인하고 필요에 따라 변경합니다.
 
+![](./assets/create-an-email-campaign-5.png)
+
 **버전 기록**
 
 버전 기록 아이콘을 클릭하여 이전 버전의 이메일을 모두 검토하고 원하는 경우 버전으로 되돌릴 수 있습니다.
+
+![](./assets/create-an-email-campaign-6.png)
 
 **이미지 및 텍스트 생성**
 
 이미지 또는 텍스트 본문을 선택하고 AI 아이콘을 클릭하여 콘텐츠를 생성하거나 재생성합니다.
 
-이미지: 이미지를 자동으로 만들거나 편집하라는 메시지를 입력합니다.
+**이미지**: 이미지를 만들거나 편집하라는 메시지를 입력하세요.
 
-텍스트: 텍스트를 더 짧거나 길게 만들거나, 색조를 업데이트하거나, 완전히 다시 작성하십시오. 사용자 정의 지침을 입력할 수도 있습니다.
+![](./assets/create-an-email-campaign-7.png)
+
+**텍스트**: 텍스트를 더 짧게 또는 더 길게 만들거나, 색조를 업데이트하거나, 완전히 다시 작성하십시오. 사용자 정의 지침을 입력할 수도 있습니다.
+
+![](./assets/create-an-email-campaign-8.png)
 
 **Adobe Express에서 이미지 편집**
 
 Adobe Express을 사용하여 Coworker for teams에서 이미지를 편집합니다. 라이선스와 함께 사용하거나 라이선스가 없어도 사용할 수 있습니다.
 
-라이선스가 있는 사용자: Adobe Express 웹 편집기에 대한 전체 액세스 권한을 보유하고 있으므로 에셋 설정을 조정하고, Firefly을 사용하여 콘텐츠를 생성하고, 텍스트를 추가하고, 추가 사용자 지정을 적용할 수 있습니다. 자세한 내용은 [Adobe Express 설명서](https://helpx.adobe.com/kr/express/web.html)를 참조하세요.
+![](./assets/create-an-email-campaign-9.png)
 
-라이센스가 없는 사용자: 다음 도구 중 하나를 사용할 수 있습니다.
+**라이선스가 있는 사용자**: Adobe Express 웹 편집기에 대한 전체 액세스 권한을 보유하고 있으므로 에셋 설정을 조정하고, Firefly을 사용하여 콘텐츠를 생성하고, 텍스트를 추가하고, 추가 사용자 지정을 적용할 수 있습니다. 자세한 내용은 [Adobe Express 설명서](https://helpx.adobe.com/express/web.html)를 참조하세요.
+
+**라이선스가 없는 사용자**: 다음 도구를 사용할 수 있습니다.
 
 * 이미지 크기 조정
 * 배경 제거
@@ -157,7 +167,7 @@ Adobe Express을 사용하여 Coworker for teams에서 이미지를 편집합니
 >
 >현재 테스트 이메일은 자신에게만 보낼 수 있으며 한 번에 하나만 보낼 수 있습니다.
 
-![](./assets/create-an-email-campaign-5.png)
+![](./assets/create-an-email-campaign-10.png)
 
 ## 6단계: 캠페인 시작
 
