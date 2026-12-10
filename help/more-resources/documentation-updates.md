@@ -4,9 +4,9 @@ description: CX Enterprise Coworker 설명서에서 새 문서와 비디오의 �
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: dfe180fcee00a2c8deede0ea2fcc4401f0e339be
 workflow-type: tm+mt
-source-wordcount: '608'
+source-wordcount: '638'
 ht-degree: 0%
 ---
 # 설명서 업데이트 {#documentation-updates}
@@ -18,6 +18,7 @@ ht-degree: 0%
 **2026년 12월 10일**
 
 * 새로운 기능: [동료의 크레딧 관리](../administration/manage-credits.md). 관리자는 조직 및 사용자 크레딧 사용을 보고, 월별 크레딧 제한을 설정하고, 한도에 도달하면 경고 및 적용을 이해할 수 있습니다.
+* 업데이트됨: [동료 채팅 워크플로](../chat/use-cases/workflows.md). 이제 Journey Optimizer 캠페인으로 이름이 지정된 Journey Optimizer 오케스트레이션 캠페인 섹션에는 작업 및 API 트리거 캠페인을 만들고 관리하기 위한 캠페인 관리 기술도 나열되어 있습니다.
 
 **2026년 12월 8일**
 
