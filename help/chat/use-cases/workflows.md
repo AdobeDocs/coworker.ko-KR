@@ -4,9 +4,9 @@ title: 동료 채팅 워크플로
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
+source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
 workflow-type: tm+mt
-source-wordcount: '9476'
+source-wordcount: '9619'
 ht-degree: 6%
 ---
 # 동료 채팅 워크플로 {#use-cases}
@@ -36,9 +36,9 @@ ht-degree: 6%
 
 **관련 정보**
 
-* [AEM의 에이전트 기능: 브랜드 경험 - 경험 프로덕션 - 사이트](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
+* [AEM의 에이전트 기능: 브랜드 경험 - 경험 프로덕션 - 사이트](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
 
-* [AEM의 에이전트 기능: 브랜드 경험 - 경험 프로덕션 - Forms](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
+* [AEM의 에이전트 기능: 브랜드 경험 - 경험 프로덕션 - Forms](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
 
 ### 개발
 
@@ -53,7 +53,7 @@ ht-degree: 6%
 
 **관련 정보**
 
-* [AEM의 에이전트 기능: 브랜드 경험 - 개발](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
+* [AEM의 에이전트 기능: 브랜드 경험 - 개발](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
 
 ### 온보딩
 
@@ -66,7 +66,7 @@ ht-degree: 6%
 
 **관련 정보**
 
-* [AEM의 에이전트 기능: 브랜드 경험 - 온보딩](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
+* [AEM의 에이전트 기능: 브랜드 경험 - 온보딩](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
 
 ## 콘텐츠 관리자
 
@@ -81,7 +81,7 @@ ht-degree: 6%
 
 **관련 정보**
 
-* [AEM의 에이전트 기능: Content Advisor - 콘텐츠 검색](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
+* [AEM의 에이전트 기능: Content Advisor - 콘텐츠 검색](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
 
 ### 콘텐츠 최적화
 
@@ -93,7 +93,7 @@ ht-degree: 6%
 
 **관련 정보**
 
-* [AEM의 에이전트 기능: 콘텐츠 관리자 - 콘텐츠 최적화](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
+* [AEM의 에이전트 기능: 콘텐츠 관리자 - 콘텐츠 최적화](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
 
 ## 브랜드 거버넌스
 
@@ -106,7 +106,7 @@ ht-degree: 6%
 
 **관련 정보**
 
-* [AEM의 에이전트 기능: 브랜드 거버넌스](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
+* [AEM의 에이전트 기능: 브랜드 거버넌스](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
 
 ## 데이터 인사이트
 
@@ -131,6 +131,7 @@ ht-degree: 6%
 | 워크플로 | 설명 | 스킬 | 애플리케이션 | 샘플 프롬프트 |
 | --- | --- | --- | --- | --- |
 | [자연어에서 대상 만들기](audiences/create-audience-from-natural-language.md) | 각 단계에서 사용자 승인을 통해 단계별 대상 생성을 조정합니다. 여기에는 B2C 및 B2B 대상이 모두 포함됩니다. | `audience-creation-flow` | Real-Time CDP | &quot;지난 30일 동안 구매한 사용자에 대한 대상 만들기&quot; <br> &quot;캘리포니아에서 고가치 충성도 구성원을 위한 세그먼트 만들기&quot; |
+| SQL을 사용하여 대상자 만들기(제한된 가용성) | 데이터 레이크 데이터 세트에서 SQL을 사용하여 대상 멤버십을 정의하고, 대상 크기를 예측하고, 사용자 승인으로 대상을 만들고, 반복되는 멤버십 새로 고침을 예약합니다. | <!-- TODO: Confirm skill name --> | Adobe Experience Platform, Real-Time CDP | &quot;평균 주문 가격이 해당 지역의 상위 10%에 해당하는 고객의 대상을 만듭니다.&quot; <br> &quot;지난 90일 동안 구매했지만 지난 30일 동안 구매하지 않은 고객의 대상을 만듭니다.&quot; <br> &quot;매주 월요일 이 대상을 새로 고칩니다.&quot; |
 | PQL 정의 작성 | XDM 속성, 동작 이벤트 또는 기존 대상에서 대상 정의를 조합하고 집계 및 시간 창을 지원합니다. | `segment-definition-assembly` | Real-Time CDP | &quot;3개 이상의 제품을 보았지만 구매하지 않은 사용자를 위한 PQL 만들기&quot; <br> &quot;내 이벤트 조건에 7일 기간 추가&quot; |
 | 대상자 검색 및 찾기 | ID, 이름, 의미 체계 검색으로 대상 찾기, 중복 감지 및 중복 분석, 세그먼트 정의에 따라 대상 찾기 | `audience-search` | Real-Time CDP | &quot;모든 충성도 대상 찾기&quot; <br> &quot;내 &#39;휴일 쇼핑객&#39; 대상이 중복되어 있습니까?&quot; |
 | 대상 크기 예상 | 폴링과 함께 Adobe Experience Platform 미리보기 API를 사용하여 PQL 표현식에 대한 프로필 도달 예상 | `audience-size-estimate` | Real-Time CDP | &quot;이 대상자의 크기는 얼마나 됩니까?&quot; <br> &quot;이 PQL 표현식에 대한 도달 범위 예상&quot; |
@@ -220,7 +221,7 @@ ht-degree: 6%
 
 >[!AVAILABILITY]
 >
->프로세스 관리자가 **베타**&#x200B;에 있습니다. 프로세스 관리자에 대한 자세한 내용은 [프로세스 관리자 개요](https://experienceleague.adobe.com/ko/docs/experience-platform/process-manager/home)를 참조하십시오.
+>프로세스 관리자가 **베타**&#x200B;에 있습니다. 프로세스 관리자에 대한 자세한 내용은 [프로세스 관리자 개요](https://experienceleague.adobe.com/en/docs/experience-platform/process-manager/home)를 참조하십시오.
 
 | 워크플로 | 설명 | 스킬 | 애플리케이션 | 샘플 프롬프트 |
 | --- | --- | --- | --- | --- |
@@ -306,9 +307,9 @@ Coworker Chat을 사용하여 Adobe Journey Optimizer에서 작업 및 API 트�
 
 **관련 정보**
 
-* [Adobe Campaign 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/get-started){target="_blank"}에서 Adobe Campaign v8에 대한 개요를 제공합니다.
-* [AI를 사용하여 작업](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/ai-features){target="_blank"}에서는 Adobe Campaign v8의 Coworker 및 사용 가능한 기술에 대한 개요를 제공합니다.
-* [Campaign 웹에서 AI를 사용하여 작업](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/start/ai-features){target="_blank"}에서는 Campaign 웹에서 Coworker를 여는 방법과 제안 프롬프트를 나열합니다.
+* [Adobe Campaign 시작](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/get-started){target="_blank"}에서 Adobe Campaign v8에 대한 개요를 제공합니다.
+* [AI를 사용하여 작업](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"}에서는 Adobe Campaign v8의 Coworker 및 사용 가능한 기술에 대한 개요를 제공합니다.
+* [Campaign 웹에서 AI를 사용하여 작업](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}에서는 Campaign 웹에서 Coworker를 여는 방법과 제안 프롬프트를 나열합니다.
 
 ## 최적화
 
@@ -358,7 +359,7 @@ Coworker Chat을 사용하여 Adobe Journey Optimizer에서 작업 및 API 트�
 | 엔티티 해결 및 연결 | 의미 체계 및 어휘 검색을 사용하여 실제 Experience Platform 엔티티에 대한 엔티티 언급을 해결하고 XDM 필드를 검색할 수 있습니다 | `entity-linking` | Adobe Experience Platform | &quot;실제 대상자로 &#39;휴일 쇼핑객&#39; 해결&quot; <br> &quot;구매 내역과 관련된 필드 찾기&quot; |
 | 사용자 정의 스킬 관리 | 세션 간에 지속되는 사용자 소유 재사용 가능한 스킬 저장, 수정 또는 삭제 | `manage-skill` | 모든 적격 지원 | &quot;해당 워크플로우를 스킬로 저장&quot; <br> &quot;내 주간 보고서 스킬 삭제&quot; <br> &quot;재사용 가능한 스킬로 전환&quot; |
 | 스트리밍 용량 및 위반 모니터링 | 샌드박스 전체에서 현재 및 과거 스트리밍 사용량, 용량 및 위반 상태 확인 | `observability-streaming-capacity`, `observability-streaming-usage`, `observability-capacity-breaches` | Adobe Experience Platform | &quot;현재 샌드박스의 현재 스트리밍 용량은 얼마입니까?&quot; <br> &quot;현재 샌드박스가 지난 주에 용량 제한을 위반했습니까?&quot; |
-| [상태 검사 평가 결과 보기](https://experienceleague.adobe.com/ko/docs/experience-platform/run-and-operate/health-checks/overview) | 샌드박스에 대한 최신 상태 검사 평가를 보고 실패한 검사를 드릴다운한 다음 영향을 받는 엔티티를 확인합니다 | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | &quot;내 샌드박스에 문제가 있습니까?&quot; <br> &quot;내 최신 상태 검사 평가에 대해 알려주세요.&quot; <br> &quot;사용자 지정 네임스페이스 설명 검사에 대한 문제는 무엇입니까?&quot; |
+| [상태 검사 평가 결과 보기](https://experienceleague.adobe.com/en/docs/experience-platform/run-and-operate/health-checks/overview) | 샌드박스에 대한 최신 상태 검사 평가를 보고 실패한 검사를 드릴다운한 다음 영향을 받는 엔티티를 확인합니다 | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | &quot;내 샌드박스에 문제가 있습니까?&quot; <br> &quot;내 최신 상태 검사 평가에 대해 알려주세요.&quot; <br> &quot;사용자 지정 네임스페이스 설명 검사에 대한 문제는 무엇입니까?&quot; |
 | 상태 검사 문제 수정 | 플래그가 지정된 ID 네임스페이스, 병합 정책 및 스키마 문제를 변경하기 전에 승인과 함께 채팅에서 직접 수정합니다 | `rao-remediate-identity-namespace-description`, `rao-remediate-merge-policy-duplicate-name`, `rao-remediate-missing-audit-field-group`, `rao-remediate-default-merge-policy-naming` | Adobe Experience Platform | &quot;ID 네임스페이스 설명 수정&quot; <br> &quot;중복 병합 정책 이름 수정&quot; <br> &quot;감사 필드 그룹이 누락된 스키마 수정&quot; <br> &quot;기본 병합 정책 이름 수정&quot; |
 
 ## 데이터 관리
@@ -367,6 +368,7 @@ Coworker Chat을 사용하여 Adobe Journey Optimizer에서 작업 및 API 트�
 | --- | --- | --- | --- | --- |
 | [최적화 또는 정리할 가치가 있는 데이터 찾기](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | 가장 크거나, 가장 적게 사용되거나, 잊어버린 데이터 세트를 정리 후보 또는 데이터 레이크 보존 정책으로 표시하여 경험 이벤트 데이터를 최적화할 수 있는지 여부를 파악합니다 | `List datasets` | Adobe Experience Platform | &quot;내 데이터가 최적화될 수 있다고 생각합니다.&quot; <br> &quot;내 데이터의 가치를 이해할 수 있도록 도와줍니다.&quot; <br> &quot;내 샌드박스 데이터 최적화&quot; <br> &quot;내 샌드박스 데이터 세트 정리&quot; |
 | [데이터 집합에 대한 사용 조사 및 유지 관리](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | 자세히 살펴볼 가치가 있는 데이터 세트를 찾으면 데이터 세트가 얼마나 활발하게 사용되는지 확인하고, 잠재적인 데이터 레이크 보존 정책의 영향을 모델링하고, 변경 전 검토 및 승인을 통해 준비가 되면 해당 정책을 설정, 변경 또는 제거합니다 | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | &quot;웹 이벤트 데이터 세트가 얼마나 활발하게 사용되고 있습니까?&quot; <br> &quot;이 데이터 세트에 60일 보존 기간을 설정하면 어떤 영향이 있습니까?&quot; |
+| [SQL로 데이터 준비 및 관리](./data-management/sql-data-prep.md) | 자연어에서 SQL 생성, 쿼리 결과 미리보기, 기존 쿼리 최적화, SQL 오류 진단 및 수정, 경고와 함께 반복 쿼리 예약 | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | &quot;이벤트 유형별로 고객 참여를 요약하려면 SQL 쿼리를 작성하십시오.&quot; <br> &quot;결과를 변경하지 않고 이 쿼리를 최적화하십시오.&quot; <br> &quot;이 SQL 오류를 진단하고 수정하십시오.&quot; <br> &quot;이 쿼리가 매일 실행되도록 예약하며 실패할 경우 내게 알립니다.&quot; |
 
 ## 샌드박스 도구
 
