@@ -1,9 +1,29 @@
 ---
 title: 동료 프로젝트에서 구현 체크리스트 생성
 description: Coworker Projects에서 할당 및 추적할 수 있는 단계를 사용하여 구현 안내서 계획에서 미리 채워진 구현 체크리스트를 생성하는 방법을 알아봅니다.
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -32,6 +52,9 @@ Adobe CX Enterprise Coworker은 Customer Journey Analytics, Adobe Analytics에�
 
 * 팀이 진행하기 전에 승인해야 하는 단계에 대한 승인 게이트를 소개합니다.
 
+## Customer Journey Analytics 구현 계획: 단계별 계획
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## 시작하기에 앞서
 

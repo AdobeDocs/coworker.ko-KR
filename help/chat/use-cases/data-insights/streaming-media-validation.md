@@ -1,9 +1,37 @@
 ---
 title: Coworker를 사용하여 Streaming Media 구현 확인
 description: Coworker의 스트리밍 미디어 유효성 검사 스킬이 구성, 세션 및 로그를 검사하여 구현이 올바르게 추적되고 있는지 확인하는 방법을 알아봅니다.
-source-git-commit: b54085a497ca4bbf0003d5837d816206a4d40396
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23121
+TQID: 'https://experienceleague.adobe.com/SgVOzZ1T6dKZh4NKLsYe-oA47NLZnwTXllNWbOx1f6A'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 31a10710-3859-52ec-a69b-235956be51c2
+    internal-label: Chat
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
+    internal-label: Metadata
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: c1579802-ddd4-4214-8a91-97b2066abe11
+    internal-label: Troubleshooting
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '1304'
+source-wordcount: '1312'
 ht-degree: 0%
 ---
 
@@ -33,6 +61,10 @@ Streaming Media 추적을 구현하거나 문제를 해결하는 경우 이 기�
   이 기능은 현재 제한된 가용성입니다.
 
 * 구성 및 최근 세션 샘플을 롤업하는 세션 ID 또는 로그가 필요하지 않은 단일 프롬프트로 전체 상태 검사를 받습니다.
+
+## 스트리밍 미디어 구현 계획, 구현 및 유효성 검사
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
 
 ## 시작하기에 앞서
 
