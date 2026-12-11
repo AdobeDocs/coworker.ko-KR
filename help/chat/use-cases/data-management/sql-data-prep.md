@@ -10,7 +10,7 @@ ht-degree: 1%
 ---
 # SQL을 사용하여 데이터 준비 및 관리
 
-Adobe CX Enterprise Coworker의 자연어 프롬프트를 사용하여 SQL을 통해 Adobe Experience Platform 데이터를 준비하고 관리합니다. 대화에서 [데이터 Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview) 쿼리를 생성, 미리 보기, 최적화, 문제 해결 및 예약하려면 SQL 데이터 준비를 사용하십시오.
+Adobe CX Enterprise Coworker의 자연어 프롬프트를 사용하여 SQL을 통해 Adobe Experience Platform 데이터를 준비하고 관리합니다. 대화에서 [데이터 Distiller](https://experienceleague.adobe.com/ko/docs/experience-platform/query/data-distiller/overview) 쿼리를 생성, 미리 보기, 최적화, 문제 해결 및 예약하려면 SQL 데이터 준비를 사용하십시오.
 
 >[!AVAILABILITY]
 >
@@ -31,7 +31,7 @@ Coworker에서 SQL 데이터 준비를 사용하기 전에 다음을 확인합�
 
 Coworker가 SQL을 생성하거나 업데이트한 후 대화를 계속하여 결과를 미리 보거나, 쿼리를 구체화하거나, 저장하거나, 반복 실행을 예약할 수 있습니다.
 
-Coworker 인터페이스 사용에 대한 지침은 [Coworker UI 안내서](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide)를 참조하십시오.
+Coworker 인터페이스 사용에 대한 지침은 [Coworker UI 안내서](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide)를 참조하십시오.
 
 ## 지원되는 기능 {#supported-capabilities}
 
@@ -58,7 +58,7 @@ Coworker 인터페이스 사용에 대한 지침은 [Coworker UI 안내서](http
 
 동료는 적절한 데이터 세트를 확인하거나 일정에 대한 시간대를 확인하는 등 추가 정보가 필요할 때 후속 질문을 할 수 있습니다.
 
-쿼리 미리 보기는 최대 5개의 행을 반환합니다. Experience Platform에서 직접 쿼리를 실행하고 작업하려면 [쿼리 편집기 UI 안내서](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)를 참조하세요.
+쿼리 미리 보기는 최대 5개의 행을 반환합니다. Experience Platform에서 직접 쿼리를 실행하고 작업하려면 [쿼리 편집기 UI 안내서](https://experienceleague.adobe.com/ko/docs/experience-platform/query/ui/user-guide)를 참조하세요.
 
 <!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
 
@@ -116,7 +116,7 @@ Coworker에 변경 내용을 설명하고 원본 및 최적화된 SQL을 비교�
 
 SQL 작성 기능을 통해 생성된 SQL은 이미 최적화되어 있습니다. 최적화를 위해 새로 생성된 SQL을 별도로 제출할 필요가 없습니다.
 
-SQL 구문 및 지원되는 명령에 대해서는 [Query Service SQL 참조](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)를 참조하십시오.
+SQL 구문 및 지원되는 명령에 대해서는 [Query Service SQL 참조](https://experienceleague.adobe.com/ko/docs/experience-platform/query/sql/overview)를 참조하십시오.
 
 ### SQL 오류 진단 및 수정 {#diagnose-sql-errors}
 
@@ -159,7 +159,7 @@ Coworker가 쿼리를 수정한 후 쿼리를 실행하고 결과를 미리 보�
 
 ![저장된 템플릿, 일정, 시간대, 종료 날짜, 일정 상태 및 실패 경고를 포함하여 예약된 SQL 쿼리를 확인하는 동료 응답입니다.](../../assets/sql-data-prep/schedule-query.png)
 
-쿼리 일정, 되풀이 설정, 출력 데이터 세트 및 경고에 대한 자세한 내용은 [쿼리 일정](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)을 참조하세요.
+쿼리 일정, 되풀이 설정, 출력 데이터 세트 및 경고에 대한 자세한 내용은 [쿼리 일정](https://experienceleague.adobe.com/ko/docs/experience-platform/query/ui/query-schedules)을 참조하세요.
 
 ## 다음 단계 {#next-steps}
 
@@ -170,7 +170,7 @@ Coworker가 쿼리를 수정한 후 쿼리를 실행하고 결과를 미리 보�
 
 기본 Data Distiller 및 쿼리 서비스 기능에 대한 자세한 내용은 다음 안내서를 참조하십시오.
 
-- [데이터 Distiller 개요](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview)
-- [쿼리 편집기 UI 안내서](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
-- [쿼리 일정](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)
-- [쿼리 서비스 SQL 참조](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)
+- [데이터 Distiller 개요](https://experienceleague.adobe.com/ko/docs/experience-platform/query/data-distiller/overview)
+- [쿼리 편집기 UI 안내서](https://experienceleague.adobe.com/ko/docs/experience-platform/query/ui/user-guide)
+- [쿼리 일정](https://experienceleague.adobe.com/ko/docs/experience-platform/query/ui/query-schedules)
+- [쿼리 서비스 SQL 참조](https://experienceleague.adobe.com/ko/docs/experience-platform/query/sql/overview)
