@@ -6,9 +6,9 @@ description: CX Enterprise의 AI 도구에 대해 알아봅니다. CX Enterprise
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 75687e9280ae987f4b757d7330bb91f8fc8453ed
+source-git-commit: 7d6769679218c2f7f8d26aad30df051cbfeb54dc
 workflow-type: tm+mt
-source-wordcount: '426'
+source-wordcount: '427'
 ht-degree: 19%
 ---
 
@@ -129,6 +129,7 @@ ht-degree: 19%
   - [프롬프트 우수 사례](./coworker-for-teams/prompting-best-practices.md)
   - [C2PA 메타데이터](./coworker-for-teams/c2pa-metadata.md)
   - 커넥터 {#connectors}
+    - {hide-from-toc}[BigQuery](./coworker-for-teams/connectors/bigquery.md)
     - [Databricks](./coworker-for-teams/connectors/databricks.md)
     - [Hubspot](./coworker-for-teams/connectors/hubspot.md)
     - [Marketo Engage](./coworker-for-teams/connectors/marketo.md)
