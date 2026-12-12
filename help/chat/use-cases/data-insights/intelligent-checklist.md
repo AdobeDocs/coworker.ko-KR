@@ -54,7 +54,7 @@ Adobe CX Enterprise Coworker은 Customer Journey Analytics, Adobe Analytics에�
 
 ## Customer Journey Analytics 구현 계획: 단계별 계획
 
->[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510425/?captions=kor&learn=on&enablevpops)
 
 ## 시작하기에 앞서
 
