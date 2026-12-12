@@ -6,10 +6,10 @@ description: CX Enterprise의 AI 도구에 대해 알아봅니다. CX Enterprise
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 75687e9280ae987f4b757d7330bb91f8fc8453ed
 workflow-type: tm+mt
-source-wordcount: '420'
-ht-degree: 20%
+source-wordcount: '426'
+ht-degree: 19%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -57,6 +57,7 @@ ht-degree: 20%
     - 데이터 온보딩 {#data-onboarding}
       - {hide-from-toc}[동료와 데이터 온보딩](./agents/data-onboarding-skill.md)
     - 데이터 관리 {#data-management}
+      - [SQL을 사용하여 데이터 준비 및 관리](./chat/use-cases/data-management/sql-data-prep.md)
       - [데이터 레이크 보존 관리](./chat/use-cases/data-management/manage-data-lake-retention.md)
     - 대상자 {#audiences}
       - [플랫폼 상태 평가 및 대상 구축](./chat/use-cases/audiences/create-audience-from-natural-language.md)
