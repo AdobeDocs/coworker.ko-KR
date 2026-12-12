@@ -40,4 +40,4 @@ Teams용 동료는 지원되는 이미지 에셋과 연결된 C2PA 메타데이�
 
 * [생성 AI 콘텐츠 투명도](https://experienceleague.adobe.com/ko/docs/cx-enterprise-ai/experience-cloud-ai/overview/content-transparency){target="_blank"}
 * [Adobe Experience Cloud Generative AI 사용자 지침](https://www.adobe.com/kr/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"}
-* [가드레일 및 제한 사항](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/generate-content/gs-generative#generative-guardrails){target="_blank"}
+* [가드레일 및 제한 사항](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/generate-content/gs-generative#generative-guardrails){target="_blank"}
