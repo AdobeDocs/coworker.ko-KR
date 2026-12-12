@@ -64,7 +64,7 @@ Streaming Media 추적을 구현하거나 문제를 해결하는 경우 이 기�
 
 ## 스트리밍 미디어 구현 계획, 구현 및 유효성 검사
 
->[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510448/?captions=kor&learn=on&enablevpops)
 
 ## 시작하기에 앞서
 
