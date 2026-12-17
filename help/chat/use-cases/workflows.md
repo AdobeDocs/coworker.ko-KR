@@ -4,9 +4,9 @@ title: 동료 채팅 워크플로
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
+source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
 workflow-type: tm+mt
-source-wordcount: '9619'
+source-wordcount: '9613'
 ht-degree: 6%
 ---
 # 동료 채팅 워크플로 {#use-cases}
@@ -308,8 +308,8 @@ Coworker Chat을 사용하여 Adobe Journey Optimizer에서 작업 및 API 트�
 **관련 정보**
 
 * [Adobe Campaign 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/get-started){target="_blank"}에서 Adobe Campaign v8에 대한 개요를 제공합니다.
-* [AI를 사용하여 작업](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/ai-features){target="_blank"}에서는 Adobe Campaign v8의 Coworker 및 사용 가능한 기술에 대한 개요를 제공합니다.
-* [Campaign 웹에서 AI를 사용하여 작업](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/start/ai-features){target="_blank"}에서는 Campaign 웹에서 Coworker를 여는 방법과 제안 프롬프트를 나열합니다.
+* [Coworker](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"}은(는) Adobe Campaign v8의 Coworker 및 사용 가능한 스킬에 대한 개요를 제공합니다.
+* [Campaign 웹의 Coworker](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"}에서 Coworker를 여는 방법에 대해 설명하고 제안된 프롬프트를 나열합니다.
 
 ## 최적화
 

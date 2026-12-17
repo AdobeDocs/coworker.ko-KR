@@ -4,10 +4,10 @@ description: Adobe CX Enterprise Coworker의 언어 지원 및 글로벌 대응 
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 02b1c69b72e5f7523c95e25fdb9571ddd332931a
-workflow-type: ht
-source-wordcount: '1313'
-ht-degree: 100%
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
+workflow-type: tm+mt
+source-wordcount: '1325'
+ht-degree: 95%
 ---
 
 # 글로벌 지원 {#global-readiness}
@@ -71,7 +71,7 @@ ht-degree: 100%
 - 일본어
 - 한국어
 
-콘텐츠 현지화에는 별도의 [지원되는 언어 목록](#supported-translation-languages)이 있습니다. 번역을 요청하면 Coworker가 지원되는 번역 쌍 및 로케일 변형을 확인합니다.
+콘텐츠 현지화에는 별도의 [지원되는 언어 목록](#supported-translation-languages)이 있습니다. 번역을 요청하면 동료가 지원되는 소스 및 타겟 언어 쌍과 로케일 변형을 확인합니다.
 
 ## 대화 언어 동작 {#conversation-language-behavior}
 
@@ -109,7 +109,7 @@ Coworker 채팅과 상호 작용할 때 지원되는 언어 목록의 언어를 
 
 콘텐츠 현지화를 사용하면 일상적인 언어로 요청하여 텍스트와 서식 있는 텍스트를 하나 이상의 언어로 번역할 수 있습니다. 번역은 브랜드의 보이스, 톤 및 승인된 용어를 반영할 수 있습니다. 각 번역에는 검토에 도움이 되는 품질 점수가 포함되어 있습니다. 사용자가 수락하기 전까지 번역이 확정되지 않습니다.
 
-하나의 대화에서 여러 타깃 언어로 요청할 수 있습니다. Coworker는 언어 쌍을 확인하고 타깃 언어에 여러 변형이 있는 경우 추가적인 설명을 요청합니다.
+하나의 대화에서 여러 타깃 언어로 요청할 수 있습니다. 동료는 소스 및 타겟 언어 쌍을 확인하고 타겟 언어에 몇 가지 변형이 있는 경우 명확한 설명을 요청합니다.
 
 ### 지원되는 번역 언어 {#supported-translation-languages}
 
@@ -137,7 +137,7 @@ Coworker 채팅과 상호 작용할 때 지원되는 언어 목록의 언어를 
 - 튀르키예어
 - 우크라이나어
 
-이 목록은 제품 인터페이스나 Coworker 채팅 대화가 아닌 콘텐츠 현지화에 적용됩니다. Coworker는 번역하기 전에 요청된 언어 쌍이 지원되는지 확인합니다.
+이 목록은 제품 인터페이스나 Coworker 채팅 대화가 아닌 콘텐츠 현지화에 적용됩니다. 동료는 번역하기 전에 요청된 소스 및 타겟 언어 쌍이 지원되는지 확인합니다.
 
 ### 현지화 프로필 {#localization-profiles}
 
@@ -205,7 +205,7 @@ Coworker에게 특정 언어에 대한 프로필의 [!UICONTROL 스타일 지침
 
 1. 소스 언어 및 타깃 변형을 검토하고 추가 설명 질문에 답변하세요.
 
-   Coworker는 번역하기 전에 언어 쌍이 지원되는지 확인합니다.
+   동료는 번역하기 전에 소스 및 타겟 언어 쌍이 지원되는지 확인합니다.
 
 1. **[!UICONTROL 현지화 프로필]**&#x200B;을 적용할지 또는 적용하지 않고 번역할지 Coworker에게 알려 주세요.
 
