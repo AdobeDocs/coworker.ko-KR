@@ -1,7 +1,7 @@
 ---
 title: 동료의 크레딧 관리
 description: Adobe CX Enterprise Coworker에서 신용 사용을 보고, 사용자에 대한 월별 신용 한도를 설정하고, 경고를 이해하는 방법에 대해 알아봅니다. 조직의 소비를 모니터링하고 지출을 제어합니다.
-last-substantial-update: '2026-12-02T00:00:00.000Z'
+last-substantial-update: 2026-12-18
 level: Beginner
 role: Admin
 product_v2:
@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
-source-wordcount: '1462'
+source-wordcount: '1436'
 ht-degree: 0%
 ---
 <!--
@@ -35,8 +35,6 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 >
 >신용 관리가 점차 확대되고 있다. **[!UICONTROL 관리자 설정]**&#x200B;에 **[!UICONTROL 학점]**&#x200B;이 표시되지 않으면 조직에 아직 없습니다.
 
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
-
 ## 시작하기에 앞서 {#before-you-begin}
 
 신용 사용을 조회하거나 신용 한도를 설정하려면 동료 관리자여야 합니다. 신용 관리를 사용하기 위해 Adobe Experience Platform 라이선스는 필요하지 않습니다.
@@ -48,7 +46,7 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
 ## 신용 관리 작동 방식 {#how-credits-work}
 
-각 조직은 계약 기간에 대해 총 라이선스 크레딧 수를 보유하고 있습니다. 동료는 사람들이 크레딧을 사용할 때 크레딧을 사용합니다. 신용 관리는 관리자에게 다음과 같은 제어 권한을 제공합니다.
+각 조직은 연간 라이선스 기간에 대한 총 라이선스 크레딧 수를 보유하고 있습니다. 동료는 사람들이 크레딧을 사용할 때 크레딧을 사용합니다. 신용 관리는 관리자에게 다음과 같은 제어 권한을 제공합니다.
 
 * **가시성:** 조직의 라이선스, 사용량 및 사용 가능한 크레딧, 시간 경과에 따른 사용량 및 각 사용자의 사용량을 확인합니다.
 * **제한:** 각 사용자에 대해 월별 크레딧 제한을 설정합니다.
@@ -63,35 +61,35 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 1. 프로필 메뉴를 열고 **[!UICONTROL 관리자 설정]**&#x200B;을 클릭합니다.
 1. **[!UICONTROL 점수]**&#x200B;를 클릭하세요.
 
-   **[!UICONTROL 개요]** 및 **[!UICONTROL 크레딧 사용량]** 탭으로 **[!UICONTROL 크레딧]** 페이지가 열립니다.
-
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   **[!UICONTROL 크레딧]** 페이지가 두 개의 탭으로 열립니다. **[!UICONTROL 개요]** 및 **[!UICONTROL 할당]**.
 
 ## 크레딧 사용 보기 {#view-credit-usage}
 
-사용량 보기를 사용하여 조직 및 각 사용자의 사용량을 모니터링합니다. 사용 데이터는 4시간 이내에 새로 고쳐지므로 최근 활동이 아직 표시되지 않을 수 있습니다.
+사용량 보기를 사용하여 조직 및 각 사용자의 사용량을 모니터링합니다. 사용 데이터는 2시간 이내에 새로 고침되므로 최근 활동이 아직 표시되지 않을 수 있습니다.
 
 1. [신용 관리 열기](#open-credit-management).
 
-   ![계약 사용량, 선택한 기간의 사용량 및 사용량 차트를 표시하는 크레딧 페이지입니다.](./assets/credits-overview.png)
+   ![선택한 기간에 사용된 크레딧, 선택한 기간에 사용된 크레딧 및 사용 차트를 보여 주는 크레딧 페이지입니다.](./assets/credits-overview.png)
 
-1. **[!UICONTROL 개요]**&#x200B;를 클릭합니다.
+1. [!UICONTROL 학점] 페이지에서 **[!UICONTROL 개요]**&#x200B;를 클릭합니다.
 1. 첫 번째 드롭다운 메뉴에서 기간 유형을 선택합니다(예: **[!UICONTROL Month]**).
 1. 화살표 또는 두 번째 드롭다운 메뉴를 사용하여 기간을 선택합니다.
 
    모든 날짜는 UTC로 표시됩니다. 페이지에 데이터가 실행되는 날짜가 표시됩니다.
 
-1. 전체 계약 기간에 대한 사용량을 표시하는 **[!UICONTROL 계약 사용량]**&#x200B;을 검토하십시오.
+1. **[!UICONTROL 사용한 크레딧]**&#x200B;과, 선택한 기간에 대한 사용량을 보여 주는 그 옆이나 아래에 표시된 날짜 범위를 검토하십시오. 예를 들어, **[!UICONTROL 크레딧 사용 · 12월 1일 - 12월 18일]**.
 
-   * 진행률 표시줄에는 총 계약 크레딧 중 사용된 크레딧이 표시됩니다(예: 사용된 40,000개의 크레딧 중 3,297개(8%)). 나머지 크레딧도 표시됩니다.
+   * 진행률 표시줄에는 총 연간 라이선스 크레딧 중 사용된 크레딧과 남아 있는 크레딧이 표시됩니다.
    * 상태 표시기는 한도 내에 있는지 여부를 표시합니다(예: **[!UICONTROL 한도 내]**).
    * 데이터 원본(**[!UICONTROL 라이선스 사용량]**) 및 마지막 업데이트 날짜와 시간이 진행률 표시줄 아래에 나타납니다.
 
 1. 선택한 기간에 대한 요약 카드를 검토합니다.
 
-   * **[!UICONTROL 계약 크레딧]**&#x200B;에는 계약에 포함된 크레딧이 계약 기간의 시작 및 종료 날짜와 함께 표시됩니다.
-   * **[!UICONTROL 사용됨]**&#x200B;은(는) 선택한 기간에 사용된 크레딧을 이전 기간과 비교하여 표시합니다.
-   * **[!UICONTROL 남은]**&#x200B;은(는) 선택한 기간의 일일 평균 사용량과 함께 계약에 남아 있는 크레딧을 표시합니다.
+   * **[!UICONTROL 월]** 보기에서 두 번째 카드는 **[!UICONTROL 짝수 월간 분할]**&#x200B;입니다. 연간 라이선스 크레딧에서 파생된 제안된 월별 금액을 보여 줍니다. 이 금액은 한도가 아니라 제안 사항입니다.
+   * **[!UICONTROL 사용됨]**&#x200B;은(는) 선택한 기간에 사용된 크레딧을 이전 기간과 비교하여 표시합니다. **[!UICONTROL 년]** 보기에서 이 카드는 일일 평균 사용량도 보여 줍니다.
+   * **[!UICONTROL 월]** 보기에서 **[!UICONTROL 이번 달 남음]**&#x200B;은(는) 선택한 달에 남아 있는 크레딧을 보여줍니다.
+
+   크레딧은 매년 라이센스가 부여됩니다. **[!UICONTROL 월]** 및 **[!UICONTROL 분기]** 보기에서 배너는 월별 금액이 균등 분할이며 한도가 아닌 제안일 뿐이라고 설명합니다. 배너를 사용하여 선택한 기간의 남은 금액을 해석합니다. 크레딧 제한을 나타내지 않습니다.
 
    라이선스 시작일 기념일에 소비된 크레딧이 재설정되었습니다. 미사용 학점은 이월되지 않습니다.
 
@@ -99,11 +97,11 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
    * **[!UICONTROL 누적 사용]**&#x200B;은(는) 선택한 기간에 사용된 크레딧의 총 실행 횟수를 보여줍니다.
    * **[!UICONTROL 일별 사용]**&#x200B;은(는) 선택한 기간에 매일 사용되는 크레딧을 표시합니다. 파선은 일별 평균을 보여 줍니다.
-   * **[!UICONTROL 월별 합계]**&#x200B;는 계약 기간의 각 달에 사용된 크레딧을 보여 줍니다. 조회할 월을 선택합니다. 계약 기간이 두 달 남짓 시작되는 경우 첫 번째 달에는 해당 월의 일부만 해당됩니다.
+   * **[!UICONTROL 월별 합계]**&#x200B;는 연간 라이선스 기간의 각 달에 사용된 크레딧을 보여 줍니다. 조회할 월을 선택합니다. 첫 번째 달은 라이선스 기간이 두 달 남짓 시작되는 경우 그 달의 일부만 포함할 수 있습니다.
 
-   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu and whether "Used" compares to the same days of the previous month. -->
 
-1. **[!UICONTROL 크레딧 사용]**&#x200B;을 클릭하세요.
+1. **[!UICONTROL 할당]**&#x200B;을 클릭합니다.
 1. 사용자 표를 검토합니다.
 
    이 페이지에는 사용이 재설정되는 날짜와 제한이 마지막으로 업데이트된 날짜와 시간이 표시됩니다. 이 테이블에는 다음 열이 있습니다.
@@ -130,12 +128,12 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
 ## 월별 크레딧 제한 설정 {#set-credit-limits}
 
-월별 크레딧 한도를 설정하여 각 사용자가 소비할 수 있는 크레딧의 수를 제어합니다. 한 사용자, 선택한 사용자 또는 모든 사용자에 대한 제한을 설정할 수 있습니다. 계약 기간에 관계없이 각 역월(UTC)의 시작 시 제한이 재설정됩니다. **[!UICONTROL 크레딧 사용량]** 탭에는 다음 재설정 날짜가 표시됩니다.
+월별 크레딧 한도를 설정하여 각 사용자가 소비할 수 있는 크레딧의 수를 제어합니다. 한 사용자, 선택한 사용자 또는 모든 사용자에 대한 제한을 설정할 수 있습니다. 연간 라이선스 기간에 관계없이 각 UTC(달력 월)의 시작 시 제한이 재설정됩니다. **[!UICONTROL 할당]** 탭에는 다음 재설정 날짜가 표시됩니다.
 
 1. [신용 관리 열기](#open-credit-management).
-1. **[!UICONTROL 크레딧 사용]**&#x200B;을 클릭하세요.
+1. **[!UICONTROL 할당]**&#x200B;을 클릭합니다.
 
-   ![월별 한도와 모든 사용자에 대한 한도 설정 단추가 있는 사용자 테이블을 표시하는 신용 사용 탭입니다.](./assets/credit-usage.png)
+   ![월별 한도와 모든 사용자에 대한 제한 설정 단추가 있는 사용자 테이블을 표시하는 할당 탭입니다.](./assets/credits-allocation.png)
 
    이 표에는 Coworker에 액세스할 수 있는 사용자와 기술(서비스) 계정이 나와 있습니다. 동료로부터 차단된 사용자는 자격이 없으며 크레딧을 받지 못합니다.
 
@@ -151,24 +149,13 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
 1. 다음 옵션 중 하나를 선택합니다.
 
-   * **[!UICONTROL 제안된 제한]:** 동료는 각 사용자에 대한 월별 제한을 계산합니다. 자세한 내용은 [제안된 한도를 계산하는 방법](#suggested-limit)을 참조하십시오.
    * **[!UICONTROL 사용자 지정 제한]:** 선택한 사용자가 매달 사용할 수 있는 크레딧 수를 입력합니다. 예를 들어 선택한 50명의 사용자를 매월 100학점으로 제한하려면 100을 입력합니다. 사용자가 Coworker를 열 수 있도록 허용하지만 프롬프트를 제출하지 못하도록 차단하려면 0을 입력합니다.
    * **[!UICONTROL 제한 없음]:** 선택한 사용자를 제한에서 제외합니다. 사용은 계속 추적됩니다. 경영진 또는 관리자와 같이 동료가 수행할 수 있는 작업을 탐색해야 하는 사용자에게 이 옵션을 사용합니다.
-
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. 선택 사항의 요약을 검토합니다.
 1. **[!UICONTROL 적용]**&#x200B;을 클릭합니다.
 
-   이제 사용자 목록에 선택한 각 사용자에 대한 월별 제한이 표시됩니다. 새 사용자는 처음 사용할 때 기본 제한을 받습니다(설정한 경우).
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
-
-### 제안 한도 계산 방법 {#suggested-limit}
-
-제안된 제한은 매월 사용할 수 있는 크레딧을 적격 사용자 수로 나눈 후 결과를 가장 가까운 100개의 크레딧으로 반올림합니다. 매월 사용 가능한 크레딧은 현재 계약 기간의 남은 크레딧을 계약에 남아 있는 월로 나눈 것입니다. 적격 사용자는 Coworker에 액세스할 수 있는 사용자이며 면제되지 않습니다. 동료는 계약이 갱신되면 제안을 재계산합니다.
-
-<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
+   이제 사용자 목록에 선택한 각 사용자에 대한 월별 제한이 표시됩니다.
 
 ## 경고 및 제한 이해 {#alerts-and-enforcement}
 
@@ -187,13 +174,11 @@ Coworker는 사용량이 월 제한에 근접하면 사용자와 관리자에게
 * 알림은 각 개인이 알림 기본 설정에서 선택한 채널로 이동합니다. 사용자 및 관리자는 전용 이메일을 받지 못합니다.
 * 조직 수준의 경고(예: 전체 조직이 라이선스 크레딧의 80%에 도달했을 때)는 아직 사용할 수 없습니다.
 
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
-
 사용자가 차단되면 조직의 관리자 및 해당 사용자의 이름과 이메일 주소가 나열된 대화 상자를 열 수 있습니다. 사용자가 계속 사용할 수 있도록 하려면 [월별 제한을 높이거나 제거하십시오](#set-credit-limits).
 
 <!-- FLAG: Confirm that raising or removing the limit takes effect immediately (PRD notes up to 20 minutes of lead time for enforcement). -->
 
-## 이 항목에 대한 추가 도움말 {#more-help}
+## 이 주제에 대한 추가 도움말 {#more-help}
 
 * [동료에 대한 액세스 제어](./access-control.md)
 * [동료가 이벤트 감사](./audit.md)
