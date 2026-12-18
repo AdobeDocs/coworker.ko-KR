@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 477028ca0c75dc784c285cbf48ac4e327ed1006d
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
 source-wordcount: '1436'
 ht-degree: 0%
@@ -34,8 +34,6 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 >[!NOTE]
 >
 >신용 관리가 점차 확대되고 있다. **[!UICONTROL 관리자 설정]**&#x200B;에 **[!UICONTROL 학점]**&#x200B;이 표시되지 않으면 조직에 아직 없습니다.
-
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
 
 ## 시작하기에 앞서 {#before-you-begin}
 
@@ -65,8 +63,6 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
 
    **[!UICONTROL 크레딧]** 페이지가 두 개의 탭으로 열립니다. **[!UICONTROL 개요]** 및 **[!UICONTROL 할당]**.
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
-
 ## 크레딧 사용 보기 {#view-credit-usage}
 
 사용량 보기를 사용하여 조직 및 각 사용자의 사용량을 모니터링합니다. 사용 데이터는 2시간 이내에 새로 고침되므로 최근 활동이 아직 표시되지 않을 수 있습니다.
@@ -93,7 +89,7 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
    * **[!UICONTROL 사용됨]**&#x200B;은(는) 선택한 기간에 사용된 크레딧을 이전 기간과 비교하여 표시합니다. **[!UICONTROL 년]** 보기에서 이 카드는 일일 평균 사용량도 보여 줍니다.
    * **[!UICONTROL 월]** 보기에서 **[!UICONTROL 이번 달 남음]**&#x200B;은(는) 선택한 달에 남아 있는 크레딧을 보여줍니다.
 
-   크레딧은 매년 라이센스가 부여됩니다. **[!UICONTROL 월]** 및 **[!UICONTROL 분기]** 보기에서 배너는 월별 금액이 균등 분할이며 한도가 아닌 제안일 뿐이라고 설명합니다. 배너를 사용하여 선택한 기간의 남은 금액을 해석합니다. 이는 신용 한도를 나타내지 않습니다.
+   크레딧은 매년 라이센스가 부여됩니다. **[!UICONTROL 월]** 및 **[!UICONTROL 분기]** 보기에서 배너는 월별 금액이 균등 분할이며 한도가 아닌 제안일 뿐이라고 설명합니다. 배너를 사용하여 선택한 기간의 남은 금액을 해석합니다. 크레딧 제한을 나타내지 않습니다.
 
    라이선스 시작일 기념일에 소비된 크레딧이 재설정되었습니다. 미사용 학점은 이월되지 않습니다.
 
@@ -156,14 +152,10 @@ Adobe CX Enterprise Coworker의 Credit Management를 사용하여 귀사와 각 
    * **[!UICONTROL 사용자 지정 제한]:** 선택한 사용자가 매달 사용할 수 있는 크레딧 수를 입력합니다. 예를 들어 선택한 50명의 사용자를 매월 100학점으로 제한하려면 100을 입력합니다. 사용자가 Coworker를 열 수 있도록 허용하지만 프롬프트를 제출하지 못하도록 차단하려면 0을 입력합니다.
    * **[!UICONTROL 제한 없음]:** 선택한 사용자를 제한에서 제외합니다. 사용은 계속 추적됩니다. 경영진 또는 관리자와 같이 동료가 수행할 수 있는 작업을 탐색해야 하는 사용자에게 이 옵션을 사용합니다.
 
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
-
 1. 선택 사항의 요약을 검토합니다.
 1. **[!UICONTROL 적용]**&#x200B;을 클릭합니다.
 
    이제 사용자 목록에 선택한 각 사용자에 대한 월별 제한이 표시됩니다.
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
 
 ## 경고 및 제한 이해 {#alerts-and-enforcement}
 
@@ -181,8 +173,6 @@ Coworker는 사용량이 월 제한에 근접하면 사용자와 관리자에게
 * 주간 요약은 월요일 09:00 UTC에 전송됩니다. 개인 이름이 없는 사용자의 수가 한도의 80% 이상이고 수가 100%로 표시됩니다. 요일이나 시간은 변경할 수 없습니다.
 * 알림은 각 개인이 알림 기본 설정에서 선택한 채널로 이동합니다. 사용자 및 관리자는 전용 이메일을 받지 못합니다.
 * 조직 수준의 경고(예: 전체 조직이 라이선스 크레딧의 80%에 도달했을 때)는 아직 사용할 수 없습니다.
-
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
 
 사용자가 차단되면 조직의 관리자 및 해당 사용자의 이름과 이메일 주소가 나열된 대화 상자를 열 수 있습니다. 사용자가 계속 사용할 수 있도록 하려면 [월별 제한을 높이거나 제거하십시오](#set-credit-limits).
 
