@@ -308,7 +308,7 @@ Coworker Chat을 사용하여 Adobe Journey Optimizer에서 작업 및 API 트�
 **관련 정보**
 
 * [Adobe Campaign 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/get-started){target="_blank"}에서 Adobe Campaign v8에 대한 개요를 제공합니다.
-* [Coworker](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"}은(는) Adobe Campaign v8의 Coworker 및 사용 가능한 스킬에 대한 개요를 제공합니다.
+* [Coworker](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/coworker){target="_blank"}은(는) Adobe Campaign v8의 Coworker 및 사용 가능한 스킬에 대한 개요를 제공합니다.
 * [Campaign 웹의 Coworker](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"}에서 Coworker를 여는 방법에 대해 설명하고 제안된 프롬프트를 나열합니다.
 
 ## 최적화
